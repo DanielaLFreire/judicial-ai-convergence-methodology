@@ -1,0 +1,17 @@
+name: prototype-tests
+on:
+  push:
+    paths: ["prototype/**", ".github/workflows/tests.yml"]
+  pull_request:
+    paths: ["prototype/**"]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r prototype/requirements.txt
+      - run: python -I -m unittest discover -s tests -v
+        working-directory: prototype

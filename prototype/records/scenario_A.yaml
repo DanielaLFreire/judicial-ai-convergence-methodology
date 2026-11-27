@@ -1,0 +1,27 @@
+# Illustrative record for Scenario A (high-risk LLM drafting judicial decisions). Values are invented for demonstration.
+system_id: "ScenarioA-draft-LLM (fictitious)"
+risk: high
+stage: production
+in_use: true
+registered: true
+aia_done: true
+public_summary: true
+cniaj_approved: false
+dataset_sealed: true
+dir: 0.74
+eod: 0.12
+hor_90: 0.021
+psi: 0.29
+bias_confirmed: false
+breach_open_days: 40
+iep_components: 4
+ai_assisted_act: true
+tier: 3
+disclosed_in_act: false
+ai_generated_products: true
+usage_log_labelled: true
+ai_used_in_service: true
+external_user_notice: true
+precedent_affects: true
+precedent_date: "2026-11-01T09:00:00"
+adverse_event_identified_at: "2026-11-20T10:00:00"

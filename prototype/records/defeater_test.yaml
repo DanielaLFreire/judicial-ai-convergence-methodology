@@ -1,0 +1,24 @@
+# R2 triggered with an UNSEALED dataset; justification is filed but NOT approved -> rejected.
+# R4a: justification valid -> defeated.  R9a (binding): justification must be ignored.
+system_id: "Defeater-test (fictitious)"
+risk: high
+stage: production
+registered: true
+aia_done: true
+public_summary: true
+cniaj_approved: true
+dataset_sealed: false
+dir: 0.95
+eod: 0.01
+hor_90: 0.03
+psi: 0.10
+iep_components: 6
+ai_assisted_act: false
+ai_generated_products: true
+usage_log_labelled: false
+ai_used_in_service: true
+external_user_notice: true
+justifications:
+  R2:  {filed_on_sinapses: true, approved_by: null}
+  R4a: {filed_on_sinapses: true, approved_by: "CNIAJ"}
+  R9a: {filed_on_sinapses: true, approved_by: "CNIAJ"}

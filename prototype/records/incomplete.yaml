@@ -1,0 +1,5 @@
+# Missing evidence: the verifier must report gaps, not silently pass.
+system_id: "Incomplete-record (fictitious)"
+risk: high
+stage: production
+registered: true
