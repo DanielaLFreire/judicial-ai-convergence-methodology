@@ -34,13 +34,19 @@ class T(unittest.TestCase):
         self.assertEqual(r["R4b"]["result"], "open")
         self.assertTrue(rep["summary"]["critical_non_conformity"])
 
-    def test_incomplete_iep_is_critical(self):          # rule R10
+    def test_incomplete_iep_is_advisory_only(self):     # rule R10 is [F]
         rec = load("compliant"); rec["iep_components"] = 5
         rep, r = run(rec)
-        self.assertTrue(rep["summary"]["critical_non_conformity"])
-        rec["iep_components"] = 6
-        rep, _ = run(rec)
         self.assertFalse(rep["summary"]["critical_non_conformity"])
+        self.assertIn("R10", [a["rule"] for a in rep["summary"]["advisory_F"]])
+
+    def test_deployment_without_aia(self):              # rules R3b-1 (B) and R3b-2 (M)
+        rec = load("compliant"); rec["aia_done"] = False
+        rep, r = run(rec)
+        self.assertEqual(r["R3b-1"]["status"], "B")
+        self.assertEqual(r["R3b-1"]["result"], "open")
+        self.assertEqual(r["R3b-2"]["status"], "M")
+        self.assertTrue(rep["summary"]["critical_non_conformity"])
 
     def test_missing_evidence_is_undetermined_not_pass(self):
         rep, r = run(load("incomplete"))
@@ -112,7 +118,8 @@ class T(unittest.TestCase):
     def test_ties_are_reported_together(self):
         rep, _ = run(load("scenario_A"))
         acts = {c["action"] for c in rep["summary"]["controlling_responses"]}
-        self.assertTrue({"suspension_review", "critical_nc"} <= acts)
+        self.assertTrue({"suspension_review", "suspend_domain"} <= acts)
+        self.assertNotIn("critical_nc", acts)   # R10 is advisory, so Scenario A has no critical finding
 
     def test_unsafe_expression_rejected(self):
         with self.assertRaises(ValueError):

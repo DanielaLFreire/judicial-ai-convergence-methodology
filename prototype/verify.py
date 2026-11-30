@@ -244,7 +244,10 @@ def render(report):
     for r in report["rules"]:
         if r["result"] == "not_triggered":
             continue
-        L.append("[%s] %-6s %-13s %s" % (r["status"], r["id"], r["result"].upper(), r["anchor"]))
+        shown = r["result"].upper()
+        if shown == "VIOLATION" and r["status"] != "B":
+            shown = "NON-CONFORMING"   # methodological or de lege ferenda, not a legal violation
+        L.append("[%s] %-6s %-13s %s" % (r["status"], r["id"], shown, r["anchor"]))
         if r.get("defeater"):
             L.append("       defeated: " + r["defeater"])
         if r.get("defeater_rejected"):

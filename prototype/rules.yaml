@@ -26,6 +26,7 @@ action_severity:       # used only to pick the most restrictive control response
   escalate: 2
   coherence_review: 2
   fairness_review: 1
+  complete_aia: 1
   bias_alert: 1
   report: 1
   record: 1
@@ -78,12 +79,22 @@ rules:
     consequences:
       - {op: F, action: forbid_produce, violated_when: "not registered"}
 
-  - id: R3b
+  - id: R3b-1
     status: B
-    anchor: "Art. 14 and Art. 24 pars. 1-2 (duty); the deployment gate and the consequence are methodological (the Resolution fixes no moment)"
-    text: "High-risk deployment requires an AIA and a public summary; otherwise critical non-conformity and suspension review."
+    anchor: "Art. 14 (AIA for high risk) and Art. 24 pars. 1-2 (public summary); the Resolution fixes no moment for completing the AIA"
+    text: "A high-risk solution in use must have an AIA and a public summary (duty)."
     defeasible: false
     when: "risk == 'high' and stage_index >= 4"     # deployment or later
+    evidence: [risk, stage_index, aia_done, public_summary]
+    consequences:
+      - {op: O, action: complete_aia, applies_if: "not aia_done or not public_summary", satisfied_when: "aia_done and public_summary"}
+
+  - id: R3b-2
+    status: M
+    anchor: "Methodological gate and consequence (the Resolution fixes no moment for the AIA); duty in R3b-1"
+    text: "High-risk deployment without AIA or public summary is a critical non-conformity with suspension review."
+    defeasible: true
+    when: "risk == 'high' and stage_index >= 4"
     evidence: [risk, stage_index, aia_done, public_summary]
     consequences:
       - {op: S, action: critical_nc, applies_if: "not aia_done or not public_summary"}
@@ -226,9 +237,9 @@ rules:
       - {op: O, action: disclose, satisfied_when: "disclosed_in_act"}
 
   - id: R10
-    status: M
-    anchor: "Methodological: Element C.1 / IEP (de lege ferenda content)"
-    text: "A Tier 3 AI-supported act needs all six IEP components; otherwise critical non-conformity."
+    status: F
+    anchor: "None; internal to the methodology (Element C.1 / IEP, de lege ferenda content); advisory"
+    text: "A Tier 3 AI-supported act needs all six IEP components; otherwise an advisory finding of incomplete IEP."
     defeasible: true
     when: "ai_assisted_act and tier == 3"
     evidence: [ai_assisted_act, tier, iep_components]

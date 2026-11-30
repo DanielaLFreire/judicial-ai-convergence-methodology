@@ -4,7 +4,7 @@ Proof of concept that the gates and triggers of the methodology can be written a
 defeasible deontic rule base** and applied to the artefacts the methodology already produces.
 
 ## Files
-- `rules.yaml` : rules R1 ... R10 with normative status [B]/[M]/[F], anchor, defeasibility, trigger, evidence
+- `rules.yaml` : rules R1 ... R10 (R3b split into R3b-1 and R3b-2) with normative status [B]/[M]/[F], anchor, defeasibility, trigger, evidence
   fields and consequences (O obligation, F prohibition, S status declaration); parameters (illustrative thresholds).
 - `verify.py` : verifier (safe AST evaluator, no `eval`). Python >= 3.9, PyYAML.
 - `records/` : four fictitious records (Scenario A, compliant, defeater test, incomplete).
