@@ -259,6 +259,9 @@ def render(report):
             L.append("       evidence missing: " + ", ".join(sorted(set(r["missing"]))))
     L.append("-" * 72)
     s = report["summary"]
+    c = report["counts"]
+    L.append("Rules: %s   |   undetermined: %s   evidence gaps: %d" % (
+        ", ".join("%s=%s" % (k, v) for k, v in sorted(c.items())), c.get("undetermined", 0), len(report["evidence_gaps"])))
     L.append("Critical non-conformity: %s" % s["critical_non_conformity"])
     crs = s["controlling_responses"]
     L.append("Controlling response(s): %s" % ("; ".join("%s (rule %s, %s)" % (c["action"], c["rule"], c["status"]) for c in crs) if crs else "none"))
@@ -272,10 +275,10 @@ def render(report):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("rules"); ap.add_argument("record")
-    ap.add_argument("--now"); ap.add_argument("--json", action="store_true")
+    ap.add_argument("--now", required=True, help="evaluation time, ISO 8601 (mandatory: findings depend on it)"); ap.add_argument("--json", action="store_true")
     a = ap.parse_args()
     rules = yaml.safe_load(open(a.rules)); record = yaml.safe_load(open(a.record))
-    now = parse_time(a.now) if a.now else datetime.now()
+    now = parse_time(a.now)
     rep = verify(rules, record, now)
     print(json.dumps(rep, indent=2, default=str) if a.json else render(rep))
 
