@@ -378,7 +378,7 @@ The methodology applies to AI systems that produce or materially support judicia
 %% ==========================================================
 \section{Audit Protocol for External Oversight}\label{sec7}
 
-The lack of standard, judiciary-specific AIS auditing guidelines \citep{brand2025, ipie2024} is mirrored by audit practice elsewhere: all 116 bias audits published under New York City's Local Law~144 suffered from inaccessibility, incomparability and gaps in governance documentation \citep{gerchick2025}. The protocol is an instrument for oversight bodies auditing AIS. In Brazil the Resolution assigns the audit and monitoring protocol to the CNIAJ, whose methodology considers risks, safeguards and documentation, and which sets a correction deadline by severity (Art.~41). The protocol is therefore designed to be used by the CNIAJ, by court inspectorates (\textit{Corregedorias}) and, where its mandate applies, by the Federal Court of Accounts as an SAI.
+The lack of standard, judiciary-specific AIS auditing guidelines \citep{brand2025, ipie2024} is mirrored by the 116 bias audits published under New York City's Local Law~144, which suffered from inaccessibility and incomparability \citep{gerchick2025}. The protocol is an instrument for oversight bodies auditing AIS. In Brazil the Resolution assigns the audit and monitoring protocol to the CNIAJ, whose methodology considers risks, safeguards and documentation, and which sets a correction deadline by severity (Art.~41). The protocol is therefore designed to be used by the CNIAJ, by court inspectorates (\textit{Corregedorias}) and, where its mandate applies, by the Federal Court of Accounts as an SAI.
 
 It rests on a \textit{three-line model} of algorithmic governance adapted from the Institute of Internal Auditors \citep{iia2020}: the first line (Data Stewards, DPO, developers) runs day-to-day compliance; the second (court AI committees, CNIAJ, inspectorates) governs risk and approves assessments; the third (Bar, Public Defender's Office, Public Prosecutor's Office, academia, civil society) exercises independent scrutiny through public summaries and the access rights of Art.~12(VIII).
 
@@ -389,7 +389,7 @@ The audit cycle has six phases: (1)~planning and scope; (2)~evidence requisition
 %% ==========================================================
 \section{Illustrative Application and Verification}\label{sec8}
 
-Evaluation is limited to what can be done without access to an operating court: a coverage matrix, a documentary application to national data, five stress tests, an executable check of the rules, and a statement of the conditions for external validation. All exercises were designed and run by the authors, so they show internal consistency and not external validity. Following design-science practice \citep{hevner2004}, three criteria were fixed before the exercises: \textit{coverage} (the catalogue states which operational duties of the Resolution it covers and which it excludes), \textit{traceability} (every rule carries an article anchor or an explicit statement that none exists, and a normative status), and \textit{actionability} (a recorded case yields a determinate finding or an explicit evidence gap). Coverage is addressed in Section~\ref{sec8.0}; traceability and actionability in the sections that follow.
+Evaluation is limited to what can be done without access to an operating court: a coverage matrix, a documentary application to national data, five stress tests, an executable check of the rules, a probe of public evidence on one court system, and a statement of the conditions for external validation. All exercises were designed and run by the authors, so they show internal consistency and not external validity. Following design-science practice \citep{hevner2004}, three criteria were fixed before the exercises: \textit{coverage} (the catalogue states which operational duties of the Resolution it covers and which it excludes), \textit{traceability} (every rule carries an article anchor or an explicit statement that none exists, and a normative status), and \textit{actionability} (a recorded case yields a determinate finding or an explicit evidence gap). Coverage is addressed in Section~\ref{sec8.0}; traceability and actionability in the sections that follow.
 
 \subsection{Coverage of the Resolution}\label{sec8.0}
 
@@ -448,7 +448,7 @@ General conformity & Conformity with Res.~615 & 56 fully conforming; 40 adapting
 \end{tabular}
 \end{table*}
 
-Three readings follow. First, the evidence on which compliance with the central controls would be verified is thin: only two mentions of impact assessments, and 40 of 157 projects not yet risk-assessed, although the Resolution requires registration by risk class before development or production. Second, 75 projects declare using sealed data at least occasionally, so the data-admissibility controls of Element A.2 are material and not hypothetical. Third, the report records one ``medium'' risk project, a category that the Resolution's two-tier scheme does not contemplate, which illustrates the vocabulary drift that an audit catalogue is meant to prevent. These readings cannot establish non-compliance. They show what an external auditor could and could not check from the national record, which is the audit question that the Minimum Evidence Package addresses.
+Two readings follow. First, the evidence on which compliance with the central controls would be verified is thin: only two mentions of impact assessments, and 40 of 157 projects not yet risk-assessed, although the Resolution requires registration by risk class before development or production. Second, 75 projects declare using sealed data at least occasionally, so the data-admissibility controls of Element A.2 are material and not hypothetical. These readings cannot establish non-compliance. They show what an external auditor could and could not check from the national record, which is the audit question that the Minimum Evidence Package addresses.
 
 \subsection{Stress Tests}\label{sec8.2}
 
@@ -474,26 +474,55 @@ S5 Binding precedent & C.3 review (R7) $\to$ domain suspended $\to$ re-curation 
 
 \subsection{Executable Check of the Rules}\label{sec8.3}
 
-The rules of Table~\ref{tab:rules} were implemented as a rule base and a verifier, with 18 automated tests (supplementary code). Four fictitious records exercise it. For Scenario A, evaluated on 27 November 2026, with DIR\,=\,0.74, $|$EOD$|$\,=\,0.12, HOR\,=\,2.1\%, PSI\,=\,0.29, an adverse event identified seven days earlier and a binding precedent 26 days earlier, the verifier reports the 72-hour report (R8) and the 15-day coherence review (R7) as overdue, an Automation Bias Alert (R4a, not a critical indicator because 2.1\% exceeds $\theta_c$), and open fairness and drift responses (R5a, R6). The most restrictive open responses (suspension review, domain suspension) share the top severity and are reported together, and no critical non-conformity is declared. The [B] overdue 72-hour report (R8) is therefore flagged but is not the controlling response, because severity ranks above status. The proposed rules R3c, R9c and R10 appear only as advisory, so the IEP with four of six components is reported but does not drive the finding. The HOR alert does not depend on the illustrative value: with $\theta_a$ anywhere between 2.2\% and 10\% it fires, and it stays silent only if $\theta_a\le 2.1\%$. A compliant record yields no controlling response. A record with only a risk class and a stage yields twelve evidence gaps and no pass. A defeater that is filed but not approved is rejected, and a justification filed against a binding rule is ignored.
+The rules of Table~\ref{tab:rules} were implemented as a rule base and a verifier, with 18 automated tests (supplementary code). Four fictitious records exercise it. For Scenario A, evaluated on 27 November 2026 (DIR\,=\,0.74, $|$EOD$|$\,=\,0.12, HOR\,=\,2.1\%, PSI\,=\,0.29, an adverse event identified seven days earlier and a binding precedent 26 days earlier), the verifier reports the 72-hour report (R8) and the 15-day coherence review (R7) as overdue, an Automation Bias Alert (R4a, not critical because 2.1\% exceeds $\theta_c$), and open fairness and drift responses (R5a, R6). The most restrictive open responses (suspension review, domain suspension) share the top severity and are reported together, and no critical non-conformity is declared. The [B] overdue 72-hour report is flagged but is not the controlling response, because severity ranks above status. R3c, R9c and R10 appear only as advisory, so the incomplete IEP does not drive the finding. A compliant record yields no controlling response; a record with only a risk class and a stage yields twelve evidence gaps and no pass; a defeater filed but not approved is rejected; and a justification filed against a binding rule is ignored.
 
 Three limits of the evaluator should be read with these results. It audits a snapshot of recorded evidence, not an execution trace, so it can show that a gate was not evidenced but not that it was never bypassed. Evaluation of conditions is order-dependent when several fields are missing, so the reported gaps for a single rule are a lower bound. A justification is accepted when it is filed and carries a named approver; the approver's competence is not checked. Rule R10 is declared in the rule base but advisory only, and the evaluator is run with an explicit evaluation time, since findings on deadlines (R7, R8) change with it.
 
 This shows that the rules are determinate on the cases tried and that evidence gaps are surfaced rather than hidden. It does not show that the rules are legally correct or that courts could populate the records: the records are fictitious and the thresholds illustrative.
 
+\subsection{Public-Evidence Probe}\label{sec8.5}
+
+To test what an outside auditor can see, we applied the Minimum Evidence Package (Section~\ref{sec7}) to one court system documented in public sources: STJ Logos, the generative AI engine of Brazil's Superior Court of Justice, launched in February 2025 and used by judges' chambers to draft summaries, reports and draft decisions \citep{stj2025}. Only public pages of the court and of the National Council of Justice, read on 2 December 2026, were used. Of the twelve items, none could be confirmed as a published artefact; five were partly documented (data categories and a rule for sealed cases \citep{stj2026faq}, a general description, usage metrics, an oversight commission and its minutes \citep{stj2026ata}), one was announced but not yet published (an inventory with risk classification, under a programme instituted in November 2026 \citep{stj2026in53}), and six were not found, including contract documentation for a named third-party base model (Table~\ref{tab:probe}). The risk class could not be determined: drafting decision texts can fall under a low-risk category (Annex BR4) or touch a high-risk one (AR4), and no official classification was located in the public catalogue that Art.~25 requires. This is not a finding of non-compliance, since the court may hold these artefacts internally and its programme foresees producing several of them. It shows that the audit question the catalogue poses cannot be answered from public sources alone, which is the gap that the Minimum Evidence Package and the rules are designed to expose.
+
+\begin{table}[!t]
+\centering
+\caption{Minimum Evidence Package applied to public sources on STJ Logos (December 2026).}
+\label{tab:probe}
+\footnotesize
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{3.7cm}>{\raggedright\arraybackslash}p{2.3cm}>{\raggedright\arraybackslash}p{1.6cm}@{}}
+\toprule
+\textbf{Item} & \textbf{Status} & \textbf{Source} \\
+\midrule
+1 AIA with addenda & Not found & --- \\
+2 Dataset Dossier and Seal & Partial & \citep{stj2026faq} \\
+3 Public transparency summary & Partial & \citep{stj2025} \\
+4 Lineage matrix & Not found & --- \\
+5 RACI and segregation & Partial & \citep{stj2026ata} \\
+6 Metrics dashboard & Partial (use only) & \citep{stj2025} \\
+7 Escalation logs, minutes & Partial & \citep{stj2026ata} \\
+8 Contract dossiers & Not declared & \citep{stj2026faq} \\
+9 Training records & Not found & --- \\
+10 Current risk class & Announced & \citep{stj2026in53} \\
+11 IEP for high-risk acts & Not found & --- \\
+12 Refutation Logs & Not found & --- \\
+\botrule
+\end{tabular}
+\end{table}
+
 \subsection{Scope and Limits of the Evaluation}\label{sec8.4}
 
-The documentary application establishes that the catalogue can be read against real national data; the stress tests establish that triggers and escalation paths respond to adverse conditions; the executable check shows that the rules are determinate on the cases tried; together they give a proof-of-concept methodological design. They do not constitute empirical validation in an operating court. External validity requires four tests: \textit{artefact producibility} (can courts produce Dossiers, IEPs, Refutation Logs and Guarantee Maps at the required detail?); \textit{trigger actionability} (do triggers lead to timely corrective action?); \textit{intelligibility adequacy for legal challenge} (does the IEP let affected parties formulate effective challenges?); and \textit{inter-rater consistency} (do independent auditors applying the protocol to the same system reach consistent findings, e.g., Cohen's $\kappa\ge 0.70$?). These are minimum conditions for pilot studies and are not claimed here.
+The documentary application establishes that the catalogue can be read against real national data; the stress tests establish that triggers and escalation paths respond to adverse conditions; the executable check shows that the rules are determinate on the cases tried; the probe shows what a public-source audit can and cannot see; together they give a proof-of-concept methodological design. They do not constitute empirical validation in an operating court. External validity requires four tests: \textit{artefact producibility} (can courts produce Dossiers, IEPs, Refutation Logs and Guarantee Maps at the required detail?); \textit{trigger actionability} (do triggers lead to timely corrective action?); \textit{intelligibility adequacy for legal challenge} (does the IEP let affected parties formulate effective challenges?); and \textit{inter-rater consistency} (do independent auditors applying the protocol to the same system reach consistent findings, e.g., Cohen's $\kappa\ge 0.70$?). These are minimum conditions for pilot studies and are not claimed here.
 
 %% ==========================================================
 \section{Discussion}\label{sec9}
 
 A methodological non-conformity does not automatically make a judicial act invalid. That depends on legal assessment, causal relevance and demonstrated prejudice. The methodology identifies governance failures, and what follows procedurally is decided by the courts.
 
-The main contribution is the move from a framework that describes principles to a catalogue that can be audited: each element has an objective, legal basis, artefact, conformity criterion and trigger, and the rules make triggers checkable. Its stratification matters as much as its content: the binding core is small, and the authorial proposals (IEP, Scale, Seal commitment, per-act disclosure) are the most open to critique and most in need of testing. The methodology also has a diagnostic use, since applying it exposes missing curation pipelines, undocumented chains of custody, opaque human--machine interfaces and uncontrolled outsourcing before a system fails.
+The main contribution is the move from a framework that describes principles to a catalogue that can be audited: each element has an objective, legal basis, artefact, conformity criterion and trigger, and the rules make triggers checkable. Its stratification matters as much as its content: the binding core is small, and the authorial proposals (IEP, Scale, Seal commitment, per-act disclosure) are the most open to critique and most in need of testing.
 
-\textit{Limitations.} (1)~No validation in an operating court. (2)~Thresholds are illustrative defaults and need calibration. (3)~The methodology presupposes institutional maturity that smaller courts may lack, in particular the observability needed to produce Dossiers, IEPs and Logs; cooperative auditing, with the CNJ providing shared infrastructure, is a possible mitigation and a subject for future work. (4)~Data Steward roles require specialised staff. (5)~The Bill PL~6237/2025 is pending. (6)~Disclosure and contestability may conflict with judicial secrecy, institutional security and magistrates' functional independence, and differentiated disclosure protocols still need development. (7)~There is no cost--benefit analysis. (8)~The documentary application rests on a national report with an undisclosed collection protocol.
+\textit{Limitations.} (1)~No validation in an operating court. (2)~Thresholds are illustrative defaults and need calibration. (3)~The methodology presupposes institutional maturity that smaller courts may lack, in particular the observability needed to produce Dossiers, IEPs and Logs; cooperative auditing, with the CNJ providing shared infrastructure, is a possible mitigation and a subject for future work. (4)~Data Steward roles require specialised staff. (5)~The Bill PL~6237/2025 is pending. (6)~Disclosure and contestability may conflict with judicial secrecy, institutional security and magistrates' functional independence, and differentiated disclosure protocols still need development. (7)~There is no cost--benefit analysis. (8)~The documentary application and the public-evidence probe rest on declared and public sources, which may lag practice.
 
-\textit{Transferability.} The three-layer architecture, the microstructure, the four guarantees, the Continuum, the IEP and Scale, the audit protocol and the system-type distinctions depend on features common to legal systems with a duty of reasoned decisions, adversarial proceedings and non-delegable jurisdiction. The legal bases, institutions (CNIAJ, Sinapses, \textit{Corregedorias}), the risk annex and the calibrated thresholds are Brazilian. Other jurisdictions would substitute their own, for instance GDPR for LGPD and a local model registry for Sinapses.
+\textit{Transferability.} The architecture, microstructure, guarantees, IEP and audit protocol depend on features common to legal systems with a duty of reasoned decisions, adversarial proceedings and non-delegable jurisdiction. The legal bases, institutions (CNIAJ, Sinapses, \textit{Corregedorias}), the risk annex and the thresholds are Brazilian; other jurisdictions would substitute their own, for instance GDPR for LGPD.
 
 %% ==========================================================
 \section{Conclusion}\label{sec10}
@@ -621,6 +650,18 @@ Re, R. M., \& Solow-Niederman, A. (2019). Developing artificially intelligent ju
 
 \bibitem[SAIs(2020)]{sai2020} %
 Supreme Audit Institutions of Brazil, Finland, Germany, the Netherlands, Norway and the United Kingdom. (2020). \textit{Auditing machine learning algorithms: A white paper for public auditors} (first published 24 November 2020; accessed 27 November 2026). \url{https://www.auditingalgorithms.net}
+
+\bibitem[STJ(2025)]{stj2025} %
+Superior Tribunal de Justi{\c{c}}a. (2025). STJ lan{\c{c}}a novo motor de intelig{\^{e}}ncia artificial generativa para aumentar efici{\^{e}}ncia na produ{\c{c}}{\~{a}}o de decis{\~{o}}es [News item, 12 February 2025]. \url{https://www.stj.jus.br} (accessed 2 December 2026).
+
+\bibitem[STJ(2026a)]{stj2026faq} %
+Superior Tribunal de Justi{\c{c}}a. (2026a). \textit{Perguntas frequentes: Intelig{\^{e}}ncia Artificial} [Web page, STJ Logos topic]. Central de Ajuda. \url{https://www.stj.jus.br} (accessed 2 December 2026).
+
+\bibitem[STJ(2026b)]{stj2026in53} %
+Superior Tribunal de Justi{\c{c}}a. (2026b). \textit{Instru{\c{c}}{\~{a}}o Normativa STJ/GP n.~53, de 4 de novembro de 2026: Institui o Programa Confian{\c{c}}a Digital}. Di{\'{a}}rio da Justi{\c{c}}a Eletr{\^{o}}nico, 6 November 2026.
+
+\bibitem[STJ(2026c)]{stj2026ata} %
+Superior Tribunal de Justi{\c{c}}a. (2026c). \textit{Ata da reuni{\~{a}}o da Comiss{\~{a}}o de Tecnologia da Informa{\c{c}}{\~{a}}o, Intelig{\^{e}}ncia Artificial e Seguran{\c{c}}a Cibern{\'{e}}tica, 12 de agosto de 2026}. Portal da Transpar{\^{e}}ncia. \url{https://transparencia.stj.jus.br/wp-content/uploads/Ata-da-Reuniao-da-Comissao-de-tecnologia-12-08-2026.pdf}
 
 \bibitem[UNESCO(2025)]{unesco2025} %
 UNESCO. (2025). \textit{Guidelines for the use of AI systems in courts and tribunals}. UNESCO. \url{https://open-science.unesco.org/records/r8az6-kb349}
