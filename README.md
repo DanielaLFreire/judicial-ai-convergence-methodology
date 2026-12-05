@@ -8,7 +8,8 @@ Working repository for **Article B** (methodological), prepared for the *Journal
 |---|---|
 | `manuscript/` | LaTeX source in the JCLLT template (`main_B_JCLLT.tex`) and the two figures. The journal class `BVP_JCLLT.cls` is **not** included; download the template from the journal and place it in this folder. |
 | `manuscript/figures/` | Script that generates Figure 2 (conceptual dashboard; values are illustrative). Figure 1 is provided only as a PDF. |
-| `prototype/` | Executable prototype of the defeasible deontic rules R1–R10: rule base (`rules.yaml`), verifier (`verify.py`), four fictitious records and 17 tests. See `prototype/README.md`. |
+| `supplementary/` | Anonymised Supplementary Material (`supplementary_material_B_JCLLT.tex`): S0 control cards and secrecy access protocol, S1–S9 templates. |
+| `prototype/` | Executable prototype of the status-ranked rule base R1–R10 (20 rules): rule base (`rules.yaml`), verifier (`verify.py`), four fictitious records and 18 tests. See `prototype/README.md`. |
 | `docs/` | Change log of the review round and open items. |
 
 ## Build the manuscript

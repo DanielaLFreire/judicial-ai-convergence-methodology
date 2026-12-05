@@ -185,7 +185,7 @@ rules:
 
   - id: R7
     status: M
-    anchor: "No anchor in Res. 615/2025 (Annex AR4 mentions precedents only as a high-risk context); methodological. Candidate legal basis (CPC arts. 927, 489 par. 1 VI) not verified here"
+    anchor: "Duty of coherent case law: CPC (Lei 13.105/2015) arts. 926-927 and 489 par. 1 VI, checked against the consolidated text; the 15-day deadline and the suspension are methodological. No anchor in Res. 615/2025 (Annex AR4 names precedents only as a high-risk context)"
     text: "A new binding precedent affecting the system requires a coherence review within 15 days; the domain is suspended meanwhile."
     defeasible: true
     when: "precedent_affects"
