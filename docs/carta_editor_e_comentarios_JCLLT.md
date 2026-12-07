@@ -24,13 +24,13 @@ Please consider our manuscript, "A Data-to-AI Convergence Methodology for Auditi
 
 **Use of AI tools.** The authors used an LLM-based assistant (Claude, Anthropic) for language editing, structural refinement, consistency checks across the manuscript, supplementary templates and code, and for reading public sources. The authors verified all sources, legal references, tables, rules and code, and take full responsibility for the content, accuracy and integrity of the work. The same statement appears in Section 3 of the manuscript. [Authors: confirm that this describes your use of the tool.]
 
-**Suggested reviewers (optional).** [Add up to three with expertise in computational law, AI auditing or judicial technology, none with a conflict of interest; leave blank if you prefer.]
+**Suggested reviewer (optional).** Nubia Regina Ventura, law scholar (PhD, University of São Paulo) who has published on AI as a case-management tool in Brazil's superior courts and on access to justice [Authors: add current institution, e-mail and Lattes link; confirm identity and that there is no collaboration, supervision or institutional tie with any author or with the Superior Court of Justice]. [Optionally add one or two non-Brazilian reviewers in computational law or AI auditing.]
 
 Thank you for your time and consideration.
 
 Sincerely,
 Daniela Lopes Freire (corresponding author), on behalf of Iryna Yevseyeva and Vítor Basto Fernandes
-[Affiliations and corresponding e-mail to be added; they are not in the title page provided]
+Postdoctoral Researcher, ICMC, University of São Paulo, Brazil | danielalfreire@icmc.usp.br | ORCID 0000-0002-5363-3608
 
 ---
 
