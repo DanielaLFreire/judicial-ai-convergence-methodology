@@ -16,20 +16,21 @@ Please consider our manuscript, "A Data-to-AI Convergence Methodology for Auditi
 
 **Evaluation and its limits.** The evaluation uses a coverage matrix of the Resolution, a documentary application to the CNJ national mapping of 157 AI projects, five stress tests, an executable check of the rules, and a probe of public evidence on one court system, built only from public pages. All exercises were designed and run by the authors. The paper states that they show internal consistency and not external validity, and that validation in an operating court is future work.
 
-**Related work and originality.** This manuscript has not been published and is not under consideration elsewhere. A companion manuscript on a judicial AI assessment framework (JAIAF) is under review at another venue; it is cited only as corroboration, anonymised for review, and no element of the methodology depends on it. [Confirm: the two papers share no text, tables or data.]
+**Related work and originality.** This manuscript has not been published and is not under consideration elsewhere. A companion manuscript on a judicial AI assessment framework (JAIAF) is under review at another venue, and an earlier, broader manuscript by the same authors on the Brazilian judicial sector exists [Authors: state its status and how this paper differs, since the prior-publication declaration of that title page says it is not published elsewhere]; it is cited only as corroboration, anonymised for review, and no element of the methodology depends on it. [Confirm: the two papers share no text, tables or data.]
 
 **Length.** The manuscript is about 9,990 words including references, tables and figures (estimated from the compiled PDF, which also counts running headers), at the 10,000-word limit; the count may differ by method, and the declarations and the code statement may add a few words. We are grateful for the Editorial Office's note that the requirement may be relaxed if necessary, and would be glad to confirm it in writing.
 
 **Supplementary material and code.** The supplementary file contains Template S0 (control cards for the remaining eleven elements and the secrecy access protocol) and templates S1 to S9. It is submitted with the manuscript through the system, as the Office advised. The rule base, verifier, 18 tests and four fictitious records are provided as an anonymised code archive uploaded with the submission [licence to be stated; a DOI-bearing anonymised repository can replace it at camera-ready].
 
-**Use of AI tools.** [Text to be completed by the authors, matching the statement in the Methods section: tool, tasks, and that the authors reviewed and take responsibility for all content, analysis, code and references.]
+**Use of AI tools.** The authors used an LLM-based assistant (Claude, Anthropic) for language editing, structural refinement, consistency checks across the manuscript, supplementary templates and code, and for reading public sources. The authors verified all sources, legal references, tables, rules and code, and take full responsibility for the content, accuracy and integrity of the work. The same statement appears in Section 3 of the manuscript. [Authors: confirm that this describes your use of the tool.]
 
 **Suggested reviewers (optional).** [Add up to three with expertise in computational law, AI auditing or judicial technology, none with a conflict of interest; leave blank if you prefer.]
 
 Thank you for your time and consideration.
 
 Sincerely,
-[Name], [Affiliation], [Email]
+Daniela Lopes Freire (corresponding author), on behalf of Iryna Yevseyeva and Vítor Basto Fernandes
+[Affiliations and corresponding e-mail to be added; they are not in the title page provided]
 
 ---
 
