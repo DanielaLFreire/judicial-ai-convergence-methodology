@@ -28,5 +28,5 @@ status-ranked rule base** (deontic vocabulary, approved exemptions as the only f
 - Anchors were checked against the official PDF of Res. 615/2025 (27 Nov 2026). Res. 674/2026 amends only Art. 15 (Committee composition) and touches no rule. R7 has no anchor in the Resolution; the duty it serves rests on the CPC (Lei 13.105/2015, arts. 926-927 and 489 par. 1 VI, checked against the consolidated text), while the 15-day deadline and the suspension are methodological.
 - Records are fictitious; no real court data were used. No claim of completeness or of external validation.
 - The evaluator audits a snapshot of recorded evidence, not an execution trace, and evaluation is order-dependent when several fields are missing (reported gaps are a lower bound).
-- A record with no adverse-event field is reported as an evidence gap for R8, so even the `compliant` record shows one gap.
+- A record without the adverse-event field is reported as an evidence gap for R8; the `compliant` record therefore states `adverse_event_identified_at: null` explicitly.
 - Consolidation is a simple severity ordering, not a full defeasible-logic proof procedure (cf. Governatori-style or LegalRuleML encodings).

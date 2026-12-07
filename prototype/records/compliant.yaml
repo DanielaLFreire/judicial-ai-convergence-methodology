@@ -22,3 +22,4 @@ usage_log_labelled: true
 ai_used_in_service: true
 external_user_notice: true
 precedent_affects: false
+adverse_event_identified_at: null   # explicit: no adverse event identified
