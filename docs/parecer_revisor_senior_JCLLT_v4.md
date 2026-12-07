@@ -25,3 +25,9 @@ Minor revision (aceitável para submissão após os itens de autor). Contribuiç
 
 ## Verificações que passaram
 Status das 20 regras idênticos entre tabela e `rules.yaml`; achados da §8.4 reproduzidos pelo verificador (cenário A: suspensão de revisão por R6 e suspensão de domínio por R7 controlam; R8 vencido; R3c, R9c e R10 consultivos; registro incompleto: 12 lacunas, nenhum "pass"); somas do mapeamento do CNJ (138/157 em registro; demais 157) e da sonda (5 parciais, 1 anunciado, 6 não encontrados); 18/18 testes; compilação sem erros (artigo 14 páginas, suplementar 25).
+
+## Rodada 3 (7 dez 2026): itens do parecer atendidos
+- **Anonimato:** gerados `anonymous_code_B.zip` (verificador, regras, registros e testes, sem histórico git; 18 testes passam a partir do arquivo) e `source_B_anonymous.zip` (artigo, suplementar, figuras e classe). Busca por nomes, afiliação e nome de usuário: nenhum resultado. PDFs com autor e título vazios.
+- **Limite de palavras:** carta atualizada (cerca de 9.990 palavras, no limite) e oferta de confirmar a flexibilização por escrito.
+- **19 projetos sem classificação:** o relatório do CNJ (seção 9.1, p. 10) traz 51 + 42 + 21 + 24 = 138 e não tem linha para os 19 restantes; a lacuna é do próprio relatório e já está declarada na legenda da tabela do mapeamento.
+- **Catálogo público do CNJ (art. 25):** não foi possível verificar por busca; a consulta fica com a autora.
