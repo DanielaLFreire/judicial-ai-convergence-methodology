@@ -1,0 +1,55 @@
+# Carta de apresentação e Comments for the Editor · Artigo B · JCLLT (rascunho 04/12/2026)
+
+Campos entre colchetes são seus. A carta vai ao editor, não aos revisores. Confirme na página de submissão onde cada texto deve ser colado.
+
+---
+
+## 1. Cover letter (anexar como arquivo ou colar no campo da carta)
+
+Dear Professor Governatori and Editorial Board,
+
+Please consider our manuscript, "A Data-to-AI Convergence Methodology for Auditing Judicial AI", for publication in the Journal of Computational Law and Legal Technology as an Original Research Article.
+
+**What the paper does.** Brazil's National Council of Justice (CNJ) Resolution No. 615/2025 imposes binding duties on judicial AI (risk classification, impact assessment, registration, human supervision, adverse-event reporting), but no method turns them into controls, evidence and triggers that courts and oversight bodies can check. We propose a design-science artefact: twelve control elements in three layers with an eight-field audit microstructure, an Intelligibility Evidence Package, Refutation Logs as evidence of human oversight, and a set of twenty gates and triggers written as a status-ranked rule base. Every rule is labelled as binding, methodological or *de lege ferenda*, so that readers can see how much of the catalogue is law and how much is our proposal.
+
+**Why it fits the journal.** The paper treats legal duties as checkable rules. It states the semantics of the rule base (undetermined and open states, exemptions that count only if filed and approved, a fixed order of precedence, deadlines evaluated against an explicit date), and it ships a reference implementation with automated tests. We are explicit about what the evaluator is not: it is not a defeasible-logic reasoner, it audits a snapshot of recorded evidence and not an execution trace, and it does not decide legal validity. We would welcome the Board's view on how the rule base could be mapped to LegalRuleML and defeasible deontic logic.
+
+**Evaluation and its limits.** The evaluation uses a coverage matrix of the Resolution, a documentary application to the CNJ national mapping of 157 AI projects, five stress tests, an executable check of the rules, and a probe of public evidence on one court system, built only from public pages. All exercises were designed and run by the authors. The paper states that they show internal consistency and not external validity, and that validation in an operating court is future work.
+
+**Related work and originality.** This manuscript has not been published and is not under consideration elsewhere. A companion manuscript on a judicial AI assessment framework (JAIAF) is under review at another venue; it is cited only as corroboration, anonymised for review, and no element of the methodology depends on it. [Confirm: the two papers share no text, tables or data.]
+
+**Length.** The manuscript is about 9,990 words including references, tables and figures (estimated from the compiled PDF, which also counts running headers), at the 10,000-word limit; the count may differ by method, and the declarations and the code statement may add a few words. We are grateful for the Editorial Office's note that the requirement may be relaxed if necessary, and would be glad to confirm it in writing.
+
+**Supplementary material and code.** The supplementary file contains Template S0 (control cards for the remaining eleven elements and the secrecy access protocol) and templates S1 to S9. It is submitted with the manuscript through the system, as the Office advised. The rule base, verifier, 18 tests and four fictitious records are provided as an anonymised code archive uploaded with the submission [licence to be stated; a DOI-bearing anonymised repository can replace it at camera-ready].
+
+**Use of AI tools.** [Text to be completed by the authors, matching the statement in the Methods section: tool, tasks, and that the authors reviewed and take responsibility for all content, analysis, code and references.]
+
+**Suggested reviewers (optional).** [Add up to three with expertise in computational law, AI auditing or judicial technology, none with a conflict of interest; leave blank if you prefer.]
+
+Thank you for your time and consideration.
+
+Sincerely,
+[Name], [Affiliation], [Email]
+
+---
+
+## 2. Comments for the Editor (campo próprio da submissão)
+
+**Conflicts of interest.** The authors declare no conflicts of interest with respect to this work. [Confirm: no financial or institutional relationship with CNJ, the Superior Court of Justice or any court named in the manuscript; no relationship with the journal's editors.]
+
+**Prior and related submissions.** A companion manuscript (JAIAF) is under review elsewhere and is cited in anonymised form. No other version of this manuscript has been submitted.
+
+**Data and sources.** No datasets were generated. The figures analysed come from a public CNJ report. The public-evidence probe uses only public pages of the Superior Court of Justice and of the CNJ, read on 2 December 2026; the paper does not claim non-compliance by any court.
+
+**Anonymisation.** Author names, affiliations, acknowledgement and contribution statements were removed from the manuscript and the supplementary file; the code is supplied as an archive without version-control history, and the PDFs carry empty author and title metadata. [Confirm once more before upload that the source archive carries no identifying information.]
+
+**Source archive.** The manuscript is prepared in LaTeX with the journal class, and we submit the PDF and a single archive of the source files, as the guidelines allow.
+
+---
+
+## Verificações antes de enviar
+1. Preencher nome, afiliação, e-mail, texto de uso de IA e, se quiser, revisores sugeridos.
+2. Confirmar a frase sobre o JAIAF (nenhum texto, tabela ou dado compartilhado).
+3. Conferir a contagem final de palavras depois de qualquer ajuste.
+4. A carta diz que o suplementar vai junto; ele ainda precisa ser escrito.
+5. Remover metadados dos PDFs e do arquivo-fonte (propriedades, comentários, histórico do repositório).
