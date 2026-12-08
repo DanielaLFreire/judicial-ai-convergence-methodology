@@ -24,7 +24,7 @@ Please consider our manuscript, "A Data-to-AI Convergence Methodology for Auditi
 
 **Use of AI tools.** The authors used an LLM-based assistant (Claude, Anthropic) for language editing, structural refinement, consistency checks across the manuscript, supplementary templates and code, and for reading public sources. The authors verified all sources, legal references, tables, rules and code, and take full responsibility for the content, accuracy and integrity of the work. The same statement appears in Section 3 of the manuscript. 
 
-**Suggested reviewer (optional).** Nubia Regina Ventura, PhD and MSc in Civil Procedure (University of São Paulo), LLB (UNESP). Her work covers access to justice, repetitive litigation, artificial intelligence and legal systems; she is a member of the Law and Society Association, the Brazilian Network of Empirical Legal Studies (REED), the Legalgrounds Institute and the USP/CNPq research group on access to justice and repetitive litigation. [Authors: add current institution and e-mail; she has no collaboration, supervision or institutional tie with any author, to our knowledge.] [Optionally add one or two non-Brazilian reviewers in computational law or AI auditing.]
+**Suggested reviewer (optional).** [Authors: the suggestion of Dr. Nubia Regina Ventura was withdrawn because she is a postdoctoral researcher at ICMC-USP, the corresponding author's institution (conflict of interest). Optional: suggest one to three reviewers from other institutions, preferably including non-Brazilian experts in computational law or AI auditing; give name, institution, e-mail and a one-line reason for each. The field may also be left empty.]
 
 Thank you for your time and consideration.
 
