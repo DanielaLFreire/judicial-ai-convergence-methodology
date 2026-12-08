@@ -1,0 +1,3 @@
+# Verificação do catálogo público (art. 25, Res. CNJ 615/2025) — 7 dez 2026
+Resultado: não foi localizada lista pública com grau de risco; Sinapses exige formulário de acesso; STJ Logos aparece no portal do CNJ apenas como iniciativa ("motor de IA", Caravana Conecta); a página do CNIAJ diz que o CNJ "deve disponibilizar" o catálogo. Redação adotada no artigo: limite de acesso público, não prova de ausência de cadastro/classificação.
+Mapeamento do CNJ: relatório de 14 págs. informa coleta de 6–18/11/2025, 51 tribunais respondentes, 43 com projetos (84,6%); relatório de 18 págs. tem inconsistências internas (registro Sinapses soma 138/157; "157 (81,5%)"). Artigo cita ambos (cnj2025mapeamento, cnj2025resultados).
