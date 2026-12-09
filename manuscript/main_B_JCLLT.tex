@@ -29,7 +29,7 @@ Courts adopting Artificial Intelligence (AI) need governance that can be audited
 \end{abstract}
 
 \begin{keywords}
-AI Governance, Algorithmic Auditing, Judicial AI, Rule-Based Auditing, Explainability, Public Sector AI
+AI Governance, Algorithmic Auditing, Judicial AI, Rule-Based Auditing, Explainability
 \end{keywords}
 
 \maketitle
@@ -38,18 +38,18 @@ AI Governance, Algorithmic Auditing, Judicial AI, Rule-Based Auditing, Explainab
 
 The governance of Artificial Intelligence (AI) has moved from voluntary principles to binding risk categories \citep{eu2024aiact, cnj2025}. In courts, where automated support can touch liberty, property and fundamental rights \citep{re2019}, programmatic declarations are not enough: accountability needs evidence that others can inspect.
 
-Four gaps converge in recent work. First, auditing guidance for public-sector AI is generic: reviews find no accepted methodology for Supreme Audit Institutions (SAIs) \citep{brand2025, ipie2024}, and the joint SAI catalogue for auditing machine-learning systems \citep{sai2020} addresses public administration in general, not courts or judicial acts. Second, an integrative review of the Brazilian public sector found that national AI governance remains mostly at the level of guidelines and ethical frameworks, without defined roles, artefacts and measurable outcomes \citep{goulart2025}. Third, data governance is treated in the literature as the foundation of trustworthy AI \citep{janssen2020, gupta2024}, but no judicial instrument operationalises it as a precondition of model training. A preliminary assessment of seventeen judicial AI tools against the Judicial Artificial Intelligence Assessment Framework (JAIAF) is consistent with this \citep{jaiaf2026}; it is under review, so it is cited only as corroboration and no element of the methodology depends on it. Fourth, the OECD's analysis of governmental AI use cases reports uneven governance frameworks even in justice administration, one of the leading areas of adoption \citep{oecd2025gov}.
+Four gaps converge in recent work. First, auditing guidance for public-sector AI is generic: reviews find no accepted methodology for Supreme Audit Institutions (SAIs) \citep{brand2025}\footnote{International Panel on the Information Environment (2024), \textit{Global approaches to auditing artificial intelligence: A literature review}.}, and AI-auditing reviews report fragmented practice and a lack of standardised methods \citep{laine2024, mokander2023b}. The joint SAI catalogue for auditing machine-learning systems\footnote{Supreme Audit Institutions of Brazil, Finland, Germany, the Netherlands, Norway and the United Kingdom (2020), \textit{Auditing machine learning algorithms: A white paper for public auditors}, \url{https://www.auditingalgorithms.net}.} addresses public administration in general, not courts or judicial acts. Second, an integrative review of the Brazilian public sector found that national AI governance remains mostly at the level of guidelines and ethical frameworks, without defined roles, artefacts and measurable outcomes \citep{goulart2025}; for the judiciary, the shift from principles in 2020 to prescriptive rules with risk classification in 2025 raises the question of how they will be enforced \citep{fonseca2025}. Third, data governance is treated in the literature as the foundation of trustworthy AI \citep{janssen2020}\footnote{Gupta, R., Walker, L., Corona, R., Fu, S., Petryk, S., Napolitano, J., Darrell, T., \& Reddie, A. W. (2024), Data-centric AI governance: Addressing the limitations of model-focused policies, arXiv:2409.17216 (preprint).}, but no judicial instrument operationalises it as a precondition of model training. A preliminary assessment of seventeen judicial AI tools against the Judicial Artificial Intelligence Assessment Framework (JAIAF) is consistent with this \citep{jaiaf2026}; it has been accepted for publication, and no element of the methodology depends on it. Fourth, the OECD's analysis of governmental AI use cases reports uneven governance frameworks even in justice administration, one of the leading areas of adoption\footnote{OECD (2025), \textit{Governing with artificial intelligence: The state of play and way forward in core government functions}, OECD Publishing, \url{https://doi.org/10.1787/795de142-en}.}.
 
 These gaps form a \textit{structural asymmetry}. The duties of Resolution 615/2025 are precise: risk categorisation, algorithmic impact assessment, registration, human supervision and adverse-event reporting. Yet no operational methodology turns them into the control catalogues, evidence packages and audit triggers needed to verify compliance.
 
 This article fills that space with a methodology built as a design-science artefact \citep{hevner2004, peffers2007}. Its central contribution is a judicially specific, auditable catalogue of twelve controls that treats data and algorithms as one lineage (the \textit{Data-to-AI Continuum}) and takes the socio-technical judicial AI system as the unit of audit. Three further contributions support it: (a)~the \textit{Intelligibility Evidence Package} (IEP), a multi-component evidentiary standard calibrated by act type; (b)~\textit{Refutation Logs}, which turn the claim of ``human in the loop'' into an auditable record and an early signal of automation bias; and (c)~gates and triggers expressed as a status-ranked rule base with exemptions, deadlines and evidence gaps, each labelled as binding, methodological or \textit{de lege ferenda}. The methodology is conceived as technological support for the provision of justice (\textit{suporte tecnol\'{o}gico \`{a} presta\c{c}\~{a}o jurisdicional}), with the non-delegability of jurisdiction as a boundary.
 
-Sections~\ref{sec2}--\ref{sec5} fix terms, design and the normative core; Section~\ref{sec6} presents the methodology, Section~\ref{sec7} the audit protocol, Section~\ref{sec8} the evaluation, and Sections~\ref{sec9}--\ref{sec10} the limits and conclusion.
+Section~\ref{sec6} presents the methodology, Section~\ref{sec7} the audit protocol and Section~\ref{sec8} the evaluation.
 
 %% ==========================================================
 \section{Background and Terms}\label{sec2}
 
-Data governance addresses quality, provenance, lineage and access to data assets; IT governance aligns technology with organisational goals; AI governance adds non-deterministic behaviour, bias, opacity and meaningful human oversight \citep{iso42001, zuiderwijk2021}. The \textit{Data-to-AI Continuum} is the proposition that data and algorithms must be governed and audited as one lineage: data governance is the foundation of trustworthy AI \citep{janssen2020}, and governing models without governing their data leaves an accountability gap \citep{gupta2024}. The JAIAF evaluation points the same way, since its criteria for dataset representativeness and human-in-the-loop control are the least documented across the tools it assessed \citep{jaiaf2026}.
+Data governance addresses quality, provenance, lineage and access to data assets; IT governance aligns technology with organisational goals; AI governance adds non-deterministic behaviour, bias, opacity and meaningful human oversight \citep{zuiderwijk2021}\footnote{ISO/IEC 42001:2023, \textit{Information technology -- Artificial intelligence -- Management system}.}. The \textit{Data-to-AI Continuum} is the proposition that data and algorithms must be governed and audited as one lineage: data governance is the foundation of trustworthy AI \citep{janssen2020}, and governing models without governing their data leaves an accountability gap (Gupta et al., 2024, cited in the introduction). The JAIAF evaluation points the same way, since its criteria for dataset representativeness and human-in-the-loop control are the least documented across the tools it assessed \citep{jaiaf2026}.
 
 The following terms are used throughout.
 \begin{itemize}
@@ -64,9 +64,9 @@ The following terms are used throughout.
 %% ==========================================================
 \section{Research Design and Normative Stratification}\label{sec3}
 
-The methodology was built in six design-science steps \citep{hevner2004, peffers2007}. (1)~\textit{Corpus:} Resolution 615/2025 as amended by Resolution 674/2026 \citep{cnj2025}, the LGPD (Law 13.709/2018) \citep{brasil2018lgpd}, the EU AI Act \citep{eu2024aiact}, the NIST AI RMF \citep{nist2023} and ISO/IEC 42001 \citep{iso42001}; the Bill on the national AI governance system (PL~6237/2025) \citep{brasil2025sia} was read as a legislative reference only, since it is not enacted. (2)~\textit{Gap extraction} from the reviews by \citet{brand2025}, \citet{ipie2024}, \citet{goulart2025} and the JAIAF evaluation \citep{jaiaf2026}. (3)~\textit{Translation} of each gap into a design requirement (Table~\ref{tab:requirements}). (4)~\textit{Mapping} of requirements to twelve elements in three layers. (5)~\textit{Regulatory traceability:} each element was cross-referenced to the operational articles of the Resolution and to the NIST functions, and the legal bases were checked against the official text of Resolution 615/2025; the catalogue covers the Resolution's operational duties, not every provision. (6)~\textit{Evaluation} by a coverage matrix, a documentary application to national data, stress tests and an executable check of the rules (Section~\ref{sec8}).
+The methodology was built in six design-science steps \citep{hevner2004, peffers2007}. (1)~\textit{Corpus:} Resolution 615/2025 as amended by Resolution 674/2026 \citep{cnj2025}, the LGPD (Law 13.709/2018)\footnote{Law 13.709 of 14 August 2018 (Lei Geral de Prote\c{c}\~{a}o de Dados Pessoais, LGPD).}, the EU AI Act \citep{eu2024aiact}, the NIST AI RMF\footnote{National Institute of Standards and Technology (2023), \textit{Artificial Intelligence Risk Management Framework (AI RMF 1.0)}, NIST AI 100-1, U.S. Department of Commerce, \url{https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf}.} and ISO/IEC 42001 (cited in Section~\ref{sec2}); the Bill on the national AI governance system (PL~6237/2025)\footnote{Bill (PL) 6.237/2025, submitted by the Federal Executive on 8 December 2025, Chamber of Deputies (pending).} was read as a legislative reference only, since it is not enacted. (2)~\textit{Gap extraction} from the reviews by \citet{brand2025} and \citet{goulart2025}, the IPIE review (cited in the introduction) and the JAIAF evaluation \citep{jaiaf2026}. (3)~\textit{Translation} of each gap into a design requirement (Table~\ref{tab:requirements}). (4)~\textit{Mapping} of requirements to twelve elements in three layers. (5)~\textit{Regulatory traceability:} each element was cross-referenced to the operational articles of the Resolution and to the NIST functions, and the legal bases were checked against the official text of Resolution 615/2025; the catalogue covers the Resolution's operational duties, not every provision. (6)~\textit{Evaluation} by a coverage matrix, a documentary application to national data, stress tests and an executable check of the rules (Section~\ref{sec8}).
 
-The catalogue mixes three kinds of statement, and conflating them would invite fair criticism. Table~\ref{tab:normlayers} separates them, and the label [B], [M] or [F] is carried into the rules of Section~\ref{sec6.7}.
+The catalogue mixes three kinds of statement. Table~\ref{tab:normlayers} separates them, and the label [B], [M] or [F] is carried into the rules of Section~\ref{sec6.7}.
 
 \begin{table*}[!t]
 \centering
@@ -89,7 +89,7 @@ The catalogue mixes three kinds of statement, and conflating them would invite f
 %% ==========================================================
 \section{Literature Gaps and Design Requirements}\label{sec4}
 
-Eight frameworks were compared. They were selected because they (i) target AI governance or auditing, (ii) appear in a peer-reviewed venue, an international standard, binding legislation or an official publication of an audit institution, and (iii) cover at least two of operationalisation, audit artefacts and risk classification.
+Eight frameworks were compared (NIST, ISO/IEC 42001 and the EU AI Act as cited above; capAI\footnote{Floridi, L., Holweg, M., Taddeo, M., Amaya Silva, J., M\"{o}kander, J., \& Wen, Y. (2022), capAI -- A procedure for conducting conformity assessment of AI systems in line with the EU Artificial Intelligence Act, SSRN, \url{https://doi.org/10.2139/ssrn.4064091}.}; the GAO framework\footnote{U.S. Government Accountability Office (2021), \textit{Artificial intelligence: An accountability framework for federal agencies and other entities}, GAO-21-519SP.}; the SAI catalogue, cited above; \citealt{koshiyama2022}; \citealt{lam2024}). They were selected because they (i) target AI governance or auditing, (ii) appear in a peer-reviewed venue, an international standard, binding legislation or an official publication of an audit institution, and (iii) cover at least two of operationalisation, audit artefacts and risk classification.
 
 \begin{table*}[!t]
 \centering
@@ -103,11 +103,11 @@ Eight frameworks were compared. They were selected because they (i) target AI go
 NIST AI RMF & Generic & Functions & Partial & No & No & No \\
 ISO 42001 & Generic & Mgmt system & Partial & Certif. & Partial & No \\
 EU AI Act & Generic & Regulation & No & Yes & Required & Partial \\
-capAI \citep{floridi2022} & Generic & Procedure & No & EU Act & Partial & No \\
+capAI & Generic & Procedure & No & EU Act & Partial & No \\
 Algorithm auditing \citep{koshiyama2022} & Generic & Auditing & No & No & Partial & No \\
 Assurance audits \citep{lam2024} & Generic & Criterion audit & No & No & Partial & No \\
-GAO framework \citep{gao2021} & Public sector & Principles, practices, audit procedures & Partial & No & Yes & No \\
-SAI catalogue \citep{sai2020} & Public sector (ML) & Audit catalogue, helper tool & Partial & No & Yes & No \\
+GAO framework & Public sector & Principles, practices, audit procedures & Partial & No & Yes & No \\
+SAI catalogue & Public sector (ML) & Audit catalogue, helper tool & Partial & No & Yes & No \\
 \textbf{This work} & \textbf{Judicial} & \textbf{Controls} & \textbf{Yes} & \textbf{CNJ 615} & \textbf{Yes} & \textbf{Yes} \\
 \botrule
 \end{tabular}
@@ -115,7 +115,7 @@ SAI catalogue \citep{sai2020} & Public sector (ML) & Audit catalogue, helper too
 \parbox{\textwidth}{\footnotesize \textit{Note.} Coded by the authors from the cited documents. \textit{Data--AI}: dataset governance is treated as part of the audited system. \textit{Hard law}: tied to a binding legal instrument. \textit{Audit artefacts}: specifies the evidence to be produced for audit. \textit{Judicial}: designed for courts. ``This work'' is self-coded and is not evidence of superiority.}
 \end{table*}
 
-To our knowledge, no framework combines a judicial scope, a binding regulation turned into verifiable controls, mandatory data-admissibility artefacts, constitutional grounding and the socio-technical system as the unit of audit. The public-sector frameworks \citep{gao2021, sai2020} supply audit procedures but not judicial-specific controls, and the judicial instruments of the Council of Europe \citep{cepej2018} and UNESCO \citep{unesco2025} are principle- and recommendation-level texts that we did not code in Table~\ref{tab:comparison}; they are complementary. The JAIAF assesses tools rather than governing systems and is therefore also complementary \citep{jaiaf2026}. The methodology does not replace NIST, ISO or the EU AI Act; it judicialises and operationalises them.
+To our knowledge, no framework combines a judicial scope, a binding regulation turned into verifiable controls, mandatory data-admissibility artefacts, constitutional grounding and the socio-technical system as the unit of audit. The public-sector frameworks (GAO, SAI) supply audit procedures but not judicial-specific controls, and the judicial instruments of the Council of Europe\footnote{European Commission for the Efficiency of Justice (2018), \textit{European ethical charter on the use of artificial intelligence in judicial systems and their environment}, Council of Europe.} and UNESCO\footnote{UNESCO (2025), \textit{Guidelines for the use of AI systems in courts and tribunals}.} are principle- and recommendation-level texts that we did not code in Table~\ref{tab:comparison}; they are complementary. The JAIAF assesses tools rather than governing systems and is therefore also complementary \citep{jaiaf2026}. The methodology does not replace NIST, ISO or the EU AI Act; it judicialises and operationalises them.
 
 \begin{table*}[!t]
 \centering
@@ -127,9 +127,9 @@ To our knowledge, no framework combines a judicial scope, a binding regulation t
 \textbf{Gap} & \textbf{Requirement} & \textbf{Control} & \textbf{Artefact} & \textbf{Trigger} \\
 \midrule
 G1 Few tangible governance practices \citep{goulart2025} & Control catalogue with roles, artefacts, metrics & Twelve elements, eight-field microstructure & AIA, Dossier, RACI, Guarantee Map & Phase skipped; artefact missing \\[3pt]
-G2 No judiciary-specific SAI audit standard \citep{brand2025, ipie2024, sai2020} & Phased protocol with evidence package & Six-phase protocol; three-line model & Minimum Evidence Package & Package incomplete \\[3pt]
-G3 Data curation and representativeness weakly covered \citep{gupta2024, jaiaf2026} & Mandatory data-admissibility controls & Chain of Custody; Admissibility Seal & Dataset Dossier & Training without Seal \\[3pt]
-G4 Audit concentrated in the Global North \citep{ipie2024} & Constitutional grounding; CNJ traceability & Four guarantees; legal bases per element & Regulatory map & Guarantee unaddressed \\
+G2 No judiciary-specific SAI audit standard \citep{brand2025} & Phased protocol with evidence package & Six-phase protocol; three-line model & Minimum Evidence Package & Package incomplete \\[3pt]
+G3 Data curation and representativeness weakly covered \citep{jaiaf2026} & Mandatory data-admissibility controls & Chain of Custody; Admissibility Seal & Dataset Dossier & Training without Seal \\[3pt]
+G4 Audit concentrated in the Global North & Constitutional grounding; CNJ traceability & Four guarantees; legal bases per element & Regulatory map & Guarantee unaddressed \\
 \botrule
 \end{tabular}
 \end{table*}
@@ -139,11 +139,11 @@ G4 Audit concentrated in the Global North \citep{ipie2024} & Constitutional grou
 
 \subsection{The Brazilian Regulatory Ecosystem}\label{sec5.1}
 
-Resolution 615/2025 is a binding administrative act of the CNJ, amended by Resolution 674/2026.\footnote{Resolution 615/2025 was issued on 11 March 2025; Resolution 674/2026 amends only Art.~15 (composition of the Committee, \S1), which this article cites only for the Committee's existence; all other articles cited were checked against the official text of Resolution 615/2025.} It governs the lifecycle of AI solutions in the Judiciary. It prohibits excessive-risk uses (Art.~10), sets high- and low-risk categories with audit and monitoring duties (Art.~11), requires an impact assessment for high-risk systems (Art.~14), mandates human supervision (Arts.~2(V), 34), requires representative, curated and protected training data (Arts.~7, 26, 27), imposes bias prevention and correction (Art.~8), requires registration and public summaries on the \textit{Sinapses} platform (Arts.~24--25), creates the National Committee on AI in the Judiciary (CNIAJ; Arts.~15--16) and assigns it the audit and monitoring protocol (Art.~41), and requires adverse events to be reported within 72 hours (Art.~42). The Bill establishing the national AI system (PL~6237/2025), sent by the Executive on 8 December 2025 and expected to be considered together with PL~2338/2023, is pending and may alter this architecture \citep{brasil2025sia}.
+Resolution 615/2025 is a binding administrative act of the CNJ, amended by Resolution 674/2026.\footnote{Resolution 615/2025 was issued on 11 March 2025; Resolution 674/2026 amends only Art.~15 (composition of the Committee, \S1), which this article cites only for the Committee's existence; all other articles cited were checked against the official text of Resolution 615/2025.} It governs the lifecycle of AI solutions in the Judiciary. It prohibits excessive-risk uses (Art.~10), sets high- and low-risk categories with audit and monitoring duties (Art.~11), requires an impact assessment for high-risk systems (Art.~14), mandates human supervision (Arts.~2(V), 34), requires representative, curated and protected training data (Arts.~7, 26, 27), imposes bias prevention and correction (Art.~8), requires registration and public summaries on the \textit{Sinapses} platform (Arts.~24--25), creates the National Committee on AI in the Judiciary (CNIAJ; Arts.~15--16) and assigns it the audit and monitoring protocol (Art.~41), and requires adverse events to be reported within 72 hours (Art.~42). The Bill establishing the national AI system (PL~6237/2025), sent by the Executive on 8 December 2025 and expected to be considered together with PL~2338/2023, is pending and may alter this architecture (see the Bill cited in Section~\ref{sec3}).
 
 \subsection{Four Legal-Methodological Guarantees}\label{sec5.2}
 
-The four guarantees are a methodologically selected core, not an exhaustive theory of judicial due process. They were chosen because they are the dimensions most directly translatable into auditable controls when an AI system materially participates in a judicial act. Table~\ref{tab:g2c} links each to its legal basis and to the control families of Section~\ref{sec6}. We use \textit{Algorithmic Due Process} as the umbrella label for this translation. It extends \textit{Technological Due Process} \citep{citron2008} from diagnosing how automation erodes procedural safeguards to prescribing the controls under which an AI-supported judicial act can be verified as procedurally conforming. The doctrinal consequences of non-conformity for a specific act are a question for the courts and are outside this article.
+The four guarantees are a methodologically selected core, not an exhaustive theory of judicial due process. They were chosen because they are the dimensions most directly translatable into auditable controls when an AI system materially participates in a judicial act. Table~\ref{tab:g2c} links each to its legal basis and to the control families of Section~\ref{sec6}. We use \textit{Algorithmic Due Process} as the umbrella label for this translation. It extends \textit{Technological Due Process} \citep{citron2008} from diagnosing how automation erodes procedural safeguards to prescribing the controls under which an AI-supported judicial act can be verified as procedurally conforming. Procedural due process analysis applies when government deploys AI to deprive people of liberty or property \citep{garrett2025}, and an individual right to contest AI decisions, modelled on due process, is a central proposal in this literature \citep{kaminski2021}.
 
 \begin{table*}[!t]
 \centering
@@ -259,7 +259,7 @@ On approval by the Data Steward and the DPO the dataset receives an \textit{Algo
 
 We propose that a high-risk AI-supported judicial act be accompanied by an IEP, as a prescriptive criterion of procedural conformity and justificatory sufficiency ([F]). It rests on the constitutional duty of reasoned decisions (Art.~93(IX), CF/88): a model's computational path is not a legal justification, and cannot substitute for one. The IEP is a methodological standard, not a rule of nullity.
 
-The package has six components (Table~\ref{tab:iep-ops}), assessed through converging evidence because no single method, including SHAP, is adequate for every architecture \citep{mokander2023}. The package is architecture-sensitive: for generative systems with verifiable grounding, source citation coverage carries the most weight; without reliable grounding, weight shifts to uncertainty disclosure, human review trace and operational limits on the acts the system may support.
+The package has six components (Table~\ref{tab:iep-ops}), assessed through converging evidence because no single method, including SHAP, is adequate for every architecture \citep{mokander2023}. Where liberty is at stake, the case for interpretable models rather than post-hoc explanation of opaque ones has been made for criminal justice \citep{garrett2024}. The package is architecture-sensitive: for generative systems with verifiable grounding, source citation coverage carries the most weight; without reliable grounding, weight shifts to uncertainty disclosure, human review trace and operational limits on the acts the system may support.
 
 \begin{table*}[!t]
 \centering
@@ -317,7 +317,7 @@ PSI & $\sum_{i=1}^{k}(p_i-q_i)\ln\frac{p_i}{q_i}$ & Baseline and production feat
 
 The automatic labelling of AI-generated products in usage logs (Art.~21 \S2) gives the denominators these metrics need. For HOR we propose two illustrative thresholds, an alert below $\theta_a=5\%$ and a critical non-conformity indicator below $\theta_c\approx 1\%$, over a 90-day window; both require calibration. Figure~\ref{fig:dashboard} shows how the four dimensions could be surfaced to the CNIAJ and to external auditors.
 
-\textit{Metric validity and data availability.} These metrics carry assumptions that a court must test before adopting them. The 0.80 DIR threshold derives from the four-fifths rule of United States employment-selection guidelines \citep{uniform1978}, and EOD is the true-positive-rate gap of the equal-opportunity criterion \citep{hardt2016}; neither was designed for judicial decisions. The PSI cut-off of 0.25 is a rule of thumb from credit-risk practice, not a legal standard. Both fairness metrics also need a protected attribute that Brazilian judicial records generally do not hold, and collecting it raises questions under the LGPD on sensitive data. Where the attribute is absent, the fairness dimension is treated as \textit{undetermined}, not compliant, which forces an explicit decision on proxies, sampling or controlled collection under the DPO's supervision. HOR is a proxy and not a measure of oversight quality: a low rate may reflect a good system and a high rate a poor one, so crossing $\theta_a$ opens a review and does not establish automation bias. Reviewer fatigue and strategic overriding can distort it, which is why the rate is read together with the content of the Refutation Logs and the review timestamps.
+\textit{Metric validity and data availability.} These metrics carry assumptions that a court must test before adopting them. The 0.80 DIR threshold derives from the four-fifths rule of United States employment-selection guidelines\footnote{Equal Employment Opportunity Commission et al. (1978), Uniform guidelines on employee selection procedures, 29 C.F.R. \S1607.4(D).}, and EOD is the true-positive-rate gap of the equal-opportunity criterion \citep{hardt2016}; neither was designed for judicial decisions. The PSI cut-off of 0.25 is a rule of thumb from credit-risk practice, not a legal standard. Both fairness metrics also need a protected attribute that Brazilian judicial records generally do not hold, and collecting it raises questions under the LGPD on sensitive data. Where the attribute is absent, the fairness dimension is treated as \textit{undetermined}, not compliant, which forces an explicit decision on proxies, sampling or controlled collection under the DPO's supervision. HOR is a proxy and not a measure of oversight quality: a low rate may reflect a good system and a high rate a poor one, so crossing $\theta_a$ opens a review and does not establish automation bias; experimental evidence on automation bias in public-sector decisions is itself mixed, with selective adherence to advice that matches stereotypes found in some studies \citep{alonbarkat2023}. It is therefore read together with the content of the Refutation Logs.
 
 \begin{figure}[!t]
 \centering
@@ -332,9 +332,9 @@ A control catalogue is auditable at scale only if its gates and triggers can be 
 
 Three general provisions govern the set. \textit{Precedence:} the most restrictive response controls the consolidated finding, and normative status ([B] over [M] over [F]) only breaks ties; [F] rules are advisory. \textit{Defeater validity:} a defeater counts only if the justification is filed on Sinapses and approved by the competent body, and it is never available against a [B] rule, so ``absent documented justification'' cannot become a loophole. \textit{Deadlines:} where the Resolution delegates the correction deadline to the CNIAJ (Art.~41 \S4), the methodology's default deadlines apply only until the Committee sets its own.
 
-The encoding is deliberately minimal. It does not automate legal judgement and does not decide whether a non-conformity invalidates a judicial act, which belongs to the courts. It fixes what an external body can verify from artefacts: whether the condition holds, whether a valid defeater was filed, and whether the prescribed consequence followed. \textit{Semantics.} The vocabulary is inspired by defeasible deontic approaches to normative compliance \citep{governatori2019,lam2018}, but the evaluator is deliberately weaker: there are no conflicting rules and no permissions, and the only form of defeat is an approved exemption. It audits a snapshot of recorded evidence, not an execution trace. A rule is triggered when its condition holds over the recorded evidence. If a field needed by the condition is absent, the rule is \textit{undetermined} and the evidence gap is itself reported, so that a missing record never counts as compliance; absent proof that an obligation was met leaves it \textit{open}. A triggered rule is \textit{defeated} only by a valid justification, and never if it is [B]. Among undefeated consequences the order of restrictiveness is discontinuation, prohibition, suspension, audit or review, notification; ties are reported together, and [F] rules never determine the control response or declare critical non-conformity. Obligations with a deadline (R7, R8) are evaluated against an explicit date, so that one record yields different findings before and after the deadline. A reference implementation with tests, which evaluates the rules in Table~\ref{tab:rules} over a record, is provided as supplementary code (MIT licence); Section~\ref{sec8.3} reports what it does and does not show.
+The encoding is deliberately minimal. It does not automate legal judgement and does not decide whether a non-conformity invalidates a judicial act, which belongs to the courts. It fixes what an external body can verify from artefacts: whether the condition holds, whether a valid defeater was filed, and whether the prescribed consequence followed. \textit{Semantics.} The vocabulary is inspired by defeasible deontic approaches to normative compliance \citep{governatori2019}, and comparisons of compliance-checking reasoners show what conflicting and compensatory norms require at the first-order level \citep{robaldo2024}; our evaluator is deliberately weaker: there are no conflicting rules and no permissions, and the only form of defeat is an approved exemption. It audits a snapshot of recorded evidence, not an execution trace. A rule is triggered when its condition holds over the recorded evidence. If a field needed by the condition is absent, the rule is \textit{undetermined} and the evidence gap is itself reported, so that a missing record never counts as compliance; absent proof that an obligation was met leaves it \textit{open}. A triggered rule is \textit{defeated} only by a valid justification, and never if it is [B]. Among undefeated consequences the order of restrictiveness is discontinuation, prohibition, suspension, audit or review, notification; ties are reported together, and [F] rules never determine the control response or declare critical non-conformity. Obligations with a deadline (R7, R8) are evaluated against an explicit date, so that one record yields different findings before and after the deadline. A reference implementation with tests, which evaluates the rules in Table~\ref{tab:rules} over a record, is provided as supplementary code (MIT licence); Section~\ref{sec8.3} reports what it does and does not show.
 
-Table~\ref{tab:rules} lists the core rules. The status column shows how much of the catalogue is not binding: registration, impact assessment, bias response, adverse-event reporting and logging restate the Resolution, whereas thresholds and the Admissibility Seal are methodological choices. Rules R9a--R9c separate three levels of AI-use transparency: automatic internal logging and general notice to external users are mandatory, whereas disclosure inside the act itself is left to the signing judge (Art.~33 \S3). That residual gap is where the IEP operates, and R10 records an incomplete IEP at Tier~3 as an advisory finding, because the IEP is itself a proposal ([F]) and a proposal cannot ground a critical non-conformity.
+Table~\ref{tab:rules} lists the core rules. Registration, impact assessment, bias response, adverse-event reporting and logging restate the Resolution; thresholds and the Admissibility Seal are methodological choices. Rules R9a--R9c separate three levels of AI-use transparency: automatic logging and general notice to external users are mandatory, whereas disclosure inside the act is left to the signing judge (Art.~33 \S3). That gap is where the IEP operates, and R10 treats an incomplete IEP at Tier~3 as advisory, because a proposal ([F]) cannot ground a critical non-conformity.
 
 \begin{table*}[!t]
 \centering
@@ -359,7 +359,7 @@ R5b & $\mathit{bias\_confirmed}(s)\Rightarrow \mathsf{O}\,\mathit{correct}(s)$ (
 R5c & $\mathit{bias\_confirmed}(s)\wedge\neg\mathit{removable}(s)\Rightarrow \mathsf{O}\,\mathit{discontinue}\wedge\mathsf{O}\,\mathit{cancel\_registration}\wedge\mathsf{O}\,\mathit{report}$ & none & [B] & Art.~8, \S3 \\[3pt]
 R5d & breach open longer than the deadline $\Rightarrow \mathsf{O}\,\mathit{escalate}$ (CNIAJ deadline overrides the default) & valid justification & [M] & Art.~41, \S4 \\[3pt]
 R6 & $\mathit{PSI}>0.25\Rightarrow \mathsf{O}\,\mathit{drift\_audit}\wedge\mathsf{O}\,\mathit{suspension\_review}$ & valid justification & [M] & Art.~11, \S\S1,3 \\[3pt]
-R7 & $\mathit{new\_precedent}(p)\wedge\mathit{affects}(p,s)\Rightarrow \mathsf{O}\,\mathit{coherence\_review}(s)$ within 15 d; pending $\Rightarrow \mathsf{O}\,\mathit{suspend\_domain}(s)$ & valid justification & [M] & CPC arts.~926--927, 489 \S1(VI) \citep{brasil2015cpc} for the duty; deadline and suspension are [M] \\[3pt]
+R7 & $\mathit{new\_precedent}(p)\wedge\mathit{affects}(p,s)\Rightarrow \mathsf{O}\,\mathit{coherence\_review}(s)$ within 15 d; pending $\Rightarrow \mathsf{O}\,\mathit{suspend\_domain}(s)$ & valid justification & [M] & Code of Civil Procedure (Law 13.105/2015) arts.~926--927, 489 \S1(VI) for the duty; deadline and suspension are [M] \\[3pt]
 R8 & $\mathit{adverse\_event}(s)\Rightarrow \mathsf{O}\,\mathit{report}(\text{CNIAJ})$ within 72\,h of identification (incident, causes, corrective measures) & none & [B] & Art.~42, \S\S1--2 \\[3pt]
 R9a & $\mathit{AI\_generated}(a)\Rightarrow \mathsf{O}\,\mathit{log}(a)$ automatically & none & [B] & Arts.~19 \S6, 21 \S2 \\[3pt]
 R9b & $\mathit{AI\_used}(\text{service})\Rightarrow \mathsf{O}\,\mathit{notify}(\text{external user})$, output advisory & none & [B] & Art.~33, \S\S1--2 \\[3pt]
@@ -378,9 +378,9 @@ The methodology applies to AI systems that produce or materially support judicia
 %% ==========================================================
 \section{Audit Protocol for External Oversight}\label{sec7}
 
-The lack of standard, judiciary-specific AIS auditing guidelines \citep{brand2025, ipie2024} is mirrored by the 116 bias audits published under New York City's Local Law~144, which suffered from inaccessibility and incomparability \citep{gerchick2025}. The protocol is an instrument for oversight bodies auditing AIS. In Brazil the Resolution assigns the audit and monitoring protocol to the CNIAJ, whose methodology considers risks, safeguards and documentation, and which sets a correction deadline by severity (Art.~41). The protocol is therefore designed to be used by the CNIAJ, by court inspectorates (\textit{Corregedorias}) and, where its mandate applies, by the Federal Court of Accounts as an SAI.
+The lack of standard, judiciary-specific AIS auditing guidelines \citep{brand2025} is mirrored by the 116 bias audits published under New York City's Local Law~144, which suffered from inaccessibility and incomparability \citep{gerchick2025}. The protocol is an instrument for oversight bodies auditing AIS. In Brazil the Resolution assigns the audit and monitoring protocol to the CNIAJ, whose methodology considers risks, safeguards and documentation, and which sets a correction deadline by severity (Art.~41). The protocol is therefore designed to be used by the CNIAJ, by court inspectorates (\textit{Corregedorias}) and, where its mandate applies, by the Federal Court of Accounts as an SAI.
 
-It rests on a \textit{three-line model} of algorithmic governance adapted from the Institute of Internal Auditors \citep{iia2020}: the first line (Data Stewards, DPO, developers) runs day-to-day compliance; the second (court AI committees, CNIAJ, inspectorates) governs risk and approves assessments; the third (Bar, Public Defender's Office, Public Prosecutor's Office, academia, civil society) exercises independent scrutiny through public summaries and the access rights of Art.~12(VIII).
+It rests on a \textit{three-line model} of algorithmic governance adapted from the Institute of Internal Auditors\footnote{Institute of Internal Auditors (2020), \textit{The IIA's three lines model: An update of the three lines of defense}.}: the first line (Data Stewards, DPO, developers) runs day-to-day compliance; the second (court AI committees, CNIAJ, inspectorates) governs risk and approves assessments; the third (Bar, Public Defender's Office, Public Prosecutor's Office, academia, civil society) exercises independent scrutiny through public summaries and the access rights of Art.~12(VIII).
 
 For any external audit the court produces a \textit{Minimum Evidence Package}: (1)~current AIA with addenda; (2)~Dataset Dossier with valid Seal; (3)~public transparency summary; (4)~metadata lineage matrix; (5)~RACI matrix with segregation evidence; (6)~metrics dashboard; (7)~escalation logs and ritual minutes; (8)~contract compliance dossiers; (9)~training records (logs, hyperparameters, dataset hashes); (10)~current risk classification; (11)~IEP for high-risk acts; (12)~Refutation Logs. Inability to produce items 1--10 for a high-risk system is, within the methodology, a prima facie critical non-conformity that triggers escalation and a suspension review; absence of items 11--12, which rest on proposals ([F]), is an advisory finding. A sustained zero or near-zero override rate is, within the methodology, a critical indicator (not a finding that Art.~10(I) was breached) that requires an Automation Bias Alert and review of the interface and of user training.
 
@@ -389,7 +389,7 @@ The audit cycle has six phases: (1)~planning and scope; (2)~evidence requisition
 %% ==========================================================
 \section{Illustrative Application and Verification}\label{sec8}
 
-Evaluation is limited to what can be done without access to an operating court: a coverage matrix, a documentary application to national data, five stress tests, an executable check of the rules, a probe of public evidence on one court system, and a statement of the conditions for external validation. All exercises were designed and run by the authors, so they show internal consistency and not external validity. Following design-science practice \citep{hevner2004}, three criteria were fixed before the exercises: \textit{coverage} (the catalogue states which operational duties of the Resolution it covers and which it excludes), \textit{traceability} (every rule carries an article anchor or an explicit statement that none exists, and a normative status), and \textit{actionability} (a recorded case yields a determinate finding or an explicit evidence gap). Coverage is addressed in Section~\ref{sec8.0}; traceability and actionability in the sections that follow.
+Evaluation is limited to what can be done without access to an operating court: a coverage matrix, a documentary application to national data, five stress tests, an executable check of the rules, a probe of public evidence on one court system, and a statement of the conditions for external validation. All exercises were designed and run by the authors, so they show internal consistency and not external validity. Following design-science practice \citep{hevner2004}, three criteria were fixed before the exercises: \textit{coverage} (the catalogue states which operational duties of the Resolution it covers and which it excludes), \textit{traceability} (every rule carries an article anchor or an explicit statement that none exists, and a normative status), and \textit{actionability} (a recorded case yields a determinate finding or an explicit evidence gap).
 
 \subsection{Coverage of the Resolution}\label{sec8.0}
 
@@ -482,7 +482,7 @@ This shows that the rules are determinate on the cases tried and that evidence g
 
 \subsection{Public-Evidence Probe}\label{sec8.5}
 
-To test what an outside auditor can see, we applied the Minimum Evidence Package (Section~\ref{sec7}) to one court system documented in public sources: STJ Logos, the generative AI engine of Brazil's Superior Court of Justice, launched in February 2025 and used by judges' chambers to draft summaries, reports and draft decisions \citep{stj2025}. Only public pages of the court and of the National Council of Justice, read on 2 and 7 December 2026, were used. Of the twelve items, none could be confirmed as a published artefact; five were partly documented (data categories and a rule for sealed cases \citep{stj2026faq}, a general description, usage metrics, an oversight commission and its minutes \citep{stj2026ata}), one was announced but not yet published (an inventory with risk classification, under a programme instituted in November 2026 \citep{stj2026in53}), and six were not found, including contract documentation for a named third-party base model (Table~\ref{tab:probe}). The risk class could not be determined: drafting decision texts can fall under a low-risk category (Annex BR4) or touch a high-risk one (AR4), and no official classification was located. Searches of the public CNJ and Sinapses pages found no Art.~25 list with risk degrees, and Sinapses requires an access request; this is a limit of public access, not evidence that the system is unregistered or unclassified. This is not a finding of non-compliance, since the court may hold these artefacts internally and its programme foresees producing several of them. It shows that the audit question the catalogue poses cannot be answered from public sources alone, which is the gap that the Minimum Evidence Package and the rules are designed to expose.
+To test what an outside auditor can see, we applied the Minimum Evidence Package (Section~\ref{sec7}) to one court system documented in public sources: STJ Logos, the generative AI engine of Brazil's Superior Court of Justice, launched in February 2025 and used by judges' chambers to draft summaries, reports and draft decisions\footnote{Superior Tribunal de Justi\c{c}a (2025), news item of 12 February 2025 on the launch of STJ Logos, \url{https://www.stj.jus.br} (accessed 2 December 2026).}. Only public pages of the court and of the National Council of Justice, read on 2 and 7 December 2026, were used. Of the twelve items, none could be confirmed as a published artefact; five were partly documented (data categories and a rule for sealed cases\footnote{Superior Tribunal de Justi\c{c}a (2026), \textit{Perguntas frequentes: Intelig\^{e}ncia Artificial} (STJ Logos topic), Central de Ajuda, \url{https://www.stj.jus.br} (accessed 2 December 2026).}, a general description, usage metrics, an oversight commission and its minutes\footnote{Superior Tribunal de Justi\c{c}a (2026), minutes of the meeting of the Information Technology, Artificial Intelligence and Cybersecurity Commission, 12 August 2026, Portal da Transpar\^{e}ncia, \url{https://transparencia.stj.jus.br/wp-content/uploads/Ata-da-Reuniao-da-Comissao-de-tecnologia-12-08-2026.pdf}.}), one was announced but not yet published (an inventory with risk classification, under a programme instituted in November 2026\footnote{Superior Tribunal de Justi\c{c}a (2026), Instru\c{c}\~{a}o Normativa STJ/GP n.~53 of 4 November 2026 (Programa Confian\c{c}a Digital), Di\'{a}rio da Justi\c{c}a Eletr\^{o}nico, 6 November 2026.}), and six were not found, including contract documentation for a named third-party base model (Table~\ref{tab:probe}). The risk class could not be determined: drafting decision texts can fall under a low-risk category (Annex BR4) or touch a high-risk one (AR4), and no official classification was located. Searches of the public CNJ and Sinapses pages found no Art.~25 list with risk degrees, and Sinapses requires an access request; this is a limit of public access, not evidence that the system is unregistered or unclassified. This is not a finding of non-compliance, since the court may hold these artefacts internally and its programme foresees producing several of them. It shows that the audit question the catalogue poses cannot be answered from public sources alone, which is the gap that the Minimum Evidence Package and the rules are designed to expose.
 
 \begin{table}[!t]
 \centering
@@ -494,15 +494,15 @@ To test what an outside auditor can see, we applied the Minimum Evidence Package
 \textbf{Item} & \textbf{Status} & \textbf{Source} \\
 \midrule
 1 AIA with addenda & Not found & --- \\
-2 Dataset Dossier and Seal & Partial & \citep{stj2026faq} \\
-3 Public transparency summary & Partial & \citep{stj2025} \\
+2 Dataset Dossier and Seal & Partial & FAQ \\
+3 Public transparency summary & Partial & News item \\
 4 Lineage matrix & Not found & --- \\
-5 RACI and segregation & Partial & \citep{stj2026ata} \\
-6 Metrics dashboard & Partial (use only) & \citep{stj2025} \\
-7 Escalation logs, minutes & Partial & \citep{stj2026ata} \\
-8 Contract dossiers & Not declared & \citep{stj2026faq} \\
+5 RACI and segregation & Partial & Minutes \\
+6 Metrics dashboard & Partial (use only) & News item \\
+7 Escalation logs, minutes & Partial & Minutes \\
+8 Contract dossiers & Not declared & FAQ \\
 9 Training records & Not found & --- \\
-10 Current risk class & Announced & \citep{stj2026in53} \\
+10 Current risk class & Announced & IN 53/2026 \\
 11 IEP for high-risk acts & Not found & --- \\
 12 Refutation Logs & Not found & --- \\
 \botrule
@@ -522,15 +522,15 @@ The main contribution is the move from a framework that describes principles to 
 
 \textit{Limitations.} (1)~No validation in an operating court. (2)~Thresholds are illustrative defaults and need calibration. (3)~The methodology presupposes institutional maturity that smaller courts may lack, in particular the observability needed to produce Dossiers, IEPs and Logs; cooperative auditing, with the CNJ providing shared infrastructure, is a possible mitigation and a subject for future work. (4)~Data Steward roles require specialised staff. (5)~The Bill PL~6237/2025 is pending. (6)~Disclosure and contestability may conflict with judicial secrecy, institutional security and magistrates' functional independence, and differentiated disclosure protocols still need development. (7)~There is no cost--benefit analysis. (8)~The documentary application and the public-evidence probe rest on declared and public sources, which may lag practice.
 
-\textit{Transferability.} The architecture, microstructure, guarantees, IEP and audit protocol depend on features common to legal systems with a duty of reasoned decisions, adversarial proceedings and non-delegable jurisdiction. The legal bases, institutions (CNIAJ, Sinapses, \textit{Corregedorias}), the risk annex and the thresholds are Brazilian; other jurisdictions would substitute their own, for instance GDPR for LGPD.
+\textit{Transferability.} The architecture, guarantees, IEP and audit protocol depend on features common to legal systems with reasoned decisions, adversarial proceedings and non-delegable jurisdiction; the legal bases, institutions and thresholds are Brazilian, and other jurisdictions would substitute their own.
 
 %% ==========================================================
 \section{Conclusion}\label{sec10}
 
-Judicial AI is accountable only when data and algorithms are governed as one ecosystem. This article proposes a twelve-element, three-layer control catalogue that translates the binding duties of CNJ Resolution 615/2025 into verifiable controls, labels each prescription as binding, methodological or \textit{de lege ferenda}, and expresses the central gates and triggers as a status-ranked rule base that an external body can check. Two components address the point where the Resolution leaves discretion: the Intelligibility Evidence Package, calibrated by act type, and Refutation Logs, which turn human oversight into evidence. Applied to the CNJ's national mapping, the catalogue indicates that evidence of several central controls, such as impact assessments, is not reported in the national record. The next stage is empirical: pilot courts, calibration of thresholds on Brazilian data, and longitudinal tracking of artefact production and override dynamics.
+Judicial AI is accountable only when data and algorithms are governed as one ecosystem. This article proposes a twelve-element, three-layer control catalogue that translates the binding duties of CNJ Resolution 615/2025 into verifiable controls, labels each prescription as binding, methodological or \textit{de lege ferenda}, and expresses the central gates and triggers as a status-ranked rule base that an external body can check. Applied to the CNJ's national mapping, the catalogue indicates that evidence of several central controls, such as impact assessments, is not reported in the national record. The next stage is empirical: pilot courts, calibration of thresholds on Brazilian data, and longitudinal tracking of artefact production and override dynamics.
 
 \section*{Supplementary Material}\label{supp}
-The Supplementary Material is provided as a separate file. It contains Template S0 (eight-field control cards for Elements A.1, A.3, B.1--B.5 and C.1--C.4, and the secrecy access protocol), S1 (AIA), S2 (Guarantee Compliance Map), S3 (Dataset Dossier and Admissibility Seal), S4 (Refutation Log entry), S5 (IEP production checklist by tier), S6 (audit checklist with normative stratification), S7 (discontinuity protocol), S8 (RACI matrix with segregation of duties) and S9 (metrics computation guide with a worked example). The article is self-contained: the catalogue (Table~\ref{tab:catalogue}), the rules (Table~\ref{tab:rules}) and the IEP (Table~\ref{tab:iep-ops}) appear in the main text.
+The Supplementary Material (see Data Availability) contains Template S0 (control cards for the remaining eleven elements and the secrecy access protocol) and templates S1--S9 (AIA, Guarantee Map, Dossier and Seal, Refutation Log, IEP checklist, audit checklist, discontinuity protocol, RACI, metrics guide). The article is self-contained: the catalogue (Table~\ref{tab:catalogue}), the rules (Table~\ref{tab:rules}) and the IEP (Table~\ref{tab:iep-ops}) appear in the main text.
 
 \section*{Acknowledgement}
 [Removed for anonymous review.]
@@ -545,18 +545,12 @@ This study does not contain any studies with human or animal subjects performed 
 The authors declare that they have no conflicts of interest to this work.
 
 \section*{Data Availability Statement}
-No datasets were generated. The figures analysed in Section~\ref{sec8.1} are taken from a public report of the National Council of Justice cited in the text.
-
-\section*{Code Availability Statement}
-The rule base, the verifier, the automated tests and the four fictitious records of Section~\ref{sec8.3} are provided as an anonymised code archive with the submission, under the MIT licence.
+No datasets were generated. The figures analysed in Section~\ref{sec8.2} are taken from public reports of the National Council of Justice cited in the text. The Supplementary Material (Templates S0--S9) and the code described in Section~\ref{sec8.4} (rule base, verifier, automated tests and four fictitious records; MIT licence) are available in an anonymised repository for review: \texttt{[ANONYMOUS-REPOSITORY-LINK]}.
 
 \section*{Author Contribution Statement}
 [Removed for anonymous review.]
 
 \begin{thebibliography}{99}
-
-\bibitem[Anonymous(2026)]{jaiaf2026} %
-[Author identity removed for anonymous review]. (2026). JAIAF: A multi-pillar governance assessment framework for artificial intelligence tools in judicial institutions. \textit{Manuscript under review}.
 
 \bibitem[Binns(2018)]{binns2018} %
 Binns, R. (2018). Fairness in machine learning: Lessons from political philosophy. In \textit{Proceedings of the 2018 Conference on Fairness, Accountability, and Transparency} (Proceedings of Machine Learning Research, Vol.~81, pp.~149--159). PMLR.
@@ -576,17 +570,8 @@ Conselho Nacional de Justi{\c{c}}a. (2025c). \textit{Relat{\'{o}}rio de pesquisa
 \bibitem[CNJ(2025b)]{cnj2025} %
 Conselho Nacional de Justi{\c{c}}a. (2025b). \textit{Resolu{\c{c}}{\~{a}}o n{\textordmasculine} 615, de 11 de mar{\c{c}}o de 2025: Estabelece diretrizes para o desenvolvimento, utiliza{\c{c}}{\~{a}}o e governan{\c{c}}a de solu{\c{c}}{\~{o}}es desenvolvidas com recursos de intelig{\^{e}}ncia artificial no Poder Judici{\'{a}}rio} (as amended by Resolu{\c{c}}{\~{a}}o n{\textordmasculine} 674/2026). Di{\'{a}}rio da Justi{\c{c}}a Eletr{\^{o}}nico, DJe/CNJ n.~54/2025, pp.~2--17. \url{https://atos.cnj.jus.br/atos/detalhar/6001}
 
-\bibitem[EEOC et~al.(1978)]{uniform1978} %
-Equal Employment Opportunity Commission, Civil Service Commission, Department of Labor, \& Department of Justice. (1978). Uniform guidelines on employee selection procedures. 29 C.F.R. \S1607.4(D). \url{https://www.law.cornell.edu/cfr/text/29/1607.4}
-
-\bibitem[CEPEJ(2018)]{cepej2018} %
-European Commission for the Efficiency of Justice (CEPEJ). (2018). \textit{European ethical charter on the use of artificial intelligence in judicial systems and their environment}. Council of Europe. \url{https://rm.coe.int/ethical-charter-en-for-publication-4-december-2018/16808f699c}
-
 \bibitem[European Parliament and Council(2024)]{eu2024aiact} %
 European Parliament and Council of the European Union. (2024). Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial Intelligence Act). \textit{Official Journal of the European Union}.
-
-\bibitem[Floridi et~al.(2022)]{floridi2022} %
-Floridi, L., Holweg, M., Taddeo, M., Amaya Silva, J., M{\"{o}}kander, J., \& Wen, Y. (2022). capAI -- A procedure for conducting conformity assessment of AI systems in line with the EU Artificial Intelligence Act. \textit{SSRN Electronic Journal}. \url{https://doi.org/10.2139/ssrn.4064091}
 
 \bibitem[Gerchick et~al.(2025)]{gerchick2025} %
 Gerchick, M. K., Encarnaci{\'{o}}n, R., Tanigawa-Lau, C., Armstrong, L., Guti{\'{e}}rrez, A., \& Metaxa, D. (2025). Auditing the audits: Lessons for algorithmic accountability from Local Law 144's bias audits. In \textit{Proceedings of the 2025 ACM Conference on Fairness, Accountability, and Transparency (FAccT '25)}. ACM. \url{https://doi.org/10.1145/3715275.3732004}
@@ -597,23 +582,11 @@ Goulart, J. de M., Picalho, A. C., Colombo, J. E. M., de Melo, P. A., \& Fadel, 
 \bibitem[Governatori and Mullins(2019)]{governatori2019} %
 Governatori, G., \& Mullins, R. (2019). Deontic closure and conflict in legal reasoning. In \textit{Legal Knowledge and Information Systems (JURIX 2019)}, Frontiers in Artificial Intelligence and Applications (Vol.~322, pp.~181--186). IOS Press. \url{https://doi.org/10.3233/FAIA190322}
 
-\bibitem[Gupta et~al.(2024)]{gupta2024} %
-Gupta, R., Walker, L., Corona, R., Fu, S., Petryk, S., Napolitano, J., Darrell, T., \& Reddie, A. W. (2024). Data-centric AI governance: Addressing the limitations of model-focused policies (arXiv:2409.17216). arXiv. \url{https://doi.org/10.48550/arXiv.2409.17216}
-
 \bibitem[Hardt et~al.(2016)]{hardt2016} %
-Hardt, M., Price, E., \& Srebro, N. (2016). Equality of opportunity in supervised learning. In \textit{Advances in Neural Information Processing Systems} (Vol.~29, pp.~3315--3323). \url{https://doi.org/10.48550/arXiv.1610.02413}
+Hardt, M., Price, E., \& Srebro, N. (2016). Equality of opportunity in supervised learning. In \textit{Advances in Neural Information Processing Systems} (Vol.~29, pp.~3315--3323). Curran Associates.
 
 \bibitem[Hevner et~al.(2004)]{hevner2004} %
 Hevner, A. R., March, S. T., Park, J., \& Ram, S. (2004). Design science in information systems research. \textit{MIS Quarterly}, \textit{28}(1), 75--105. \url{https://doi.org/10.2307/25148625}
-
-\bibitem[IIA(2020)]{iia2020} %
-Institute of Internal Auditors. (2020). \textit{The IIA's three lines model: An update of the three lines of defense}. \url{https://www.theiia.org/globalassets/documents/resources/the-iias-three-lines-model-an-update-of-the-three-lines-of-defense-july-2020/three-lines-model-updated-english.pdf}
-
-\bibitem[IPIE(2024)]{ipie2024} %
-International Panel on the Information Environment. (2024). \textit{Global approaches to auditing artificial intelligence: A literature review}. IPIE.
-
-\bibitem[ISO/IEC(2023)]{iso42001} %
-ISO/IEC JTC 1/SC 42. (2023). \textit{ISO/IEC 42001:2023 Information technology -- Artificial intelligence -- Management system}. International Organization for Standardization.
 
 \bibitem[Janssen et~al.(2020)]{janssen2020} %
 Janssen, M., Brous, P., Estevez, E., Barbosa, L. S., \& Janowski, T. (2020). Data governance: Organizing data for trustworthy artificial intelligence. \textit{Government Information Quarterly}, \textit{37}(3), 101493. \url{https://doi.org/10.1016/j.giq.2020.101493}
@@ -621,32 +594,14 @@ Janssen, M., Brous, P., Estevez, E., Barbosa, L. S., \& Janowski, T. (2020). Dat
 \bibitem[Koshiyama et~al.(2022)]{koshiyama2022} %
 Koshiyama, A., Kazim, E., \& Treleaven, P. (2022). Algorithm auditing: Managing the legal, ethical and technological risks of artificial intelligence, machine learning, and associated algorithms. \textit{Computer}, \textit{55}(4), 40--50. \url{https://doi.org/10.1109/MC.2021.3067225}
 
-\bibitem[Lam and Hashmi(2018)]{lam2018} %
-Lam, H.-P., \& Hashmi, M. (2018). Enabling reasoning with LegalRuleML (arXiv:1711.06128). arXiv. \url{https://doi.org/10.48550/arXiv.1711.06128}
-
 \bibitem[Lam et~al.(2024)]{lam2024} %
 Lam, K., Lange, B., Blili-Hamelin, B., Davidovic, J., Brown, S., \& Hasan, A. (2024). A framework for assurance audits of algorithmic systems. In \textit{Proceedings of the 2024 ACM Conference on Fairness, Accountability, and Transparency (FAccT '24)} (pp.~1078--1092). ACM. \url{https://doi.org/10.1145/3630106.3658957}
 
 \bibitem[M{\"{o}}kander et~al.(2023)]{mokander2023} %
 M{\"{o}}kander, J., Schuett, J., Kirk, H. R., \& Floridi, L. (2023). Auditing large language models: A three-layered approach. \textit{AI and Ethics}, \textit{3}, 1085--1115. \url{https://doi.org/10.1007/s43681-023-00289-2}
 
-\bibitem[NIST(2023)]{nist2023} %
-National Institute of Standards and Technology. (2023). \textit{Artificial intelligence risk management framework (AI RMF 1.0)} (NIST AI 100-1). U.S. Department of Commerce. \url{https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf}
-
-\bibitem[OECD(2025)]{oecd2025gov} %
-OECD. (2025). \textit{Governing with artificial intelligence: The state of play and way forward in core government functions}. OECD Publishing. \url{https://doi.org/10.1787/795de142-en}
-
 \bibitem[Peffers et~al.(2007)]{peffers2007} %
 Peffers, K., Tuunanen, T., Rothenberger, M. A., \& Chatterjee, S. (2007). A design science research methodology for information systems research. \textit{Journal of Management Information Systems}, \textit{24}(3), 45--77. \url{https://doi.org/10.2753/MIS0742-1222240302}
-
-\bibitem[Poder Executivo Federal(2025)]{brasil2025sia} %
-Poder Executivo Federal. (2025). \textit{Projeto de Lei n{\textordmasculine} 6.237/2025: Institui o Sistema Nacional para Desenvolvimento, Regula{\c{c}}{\~{a}}o e Governan{\c{c}}a de Intelig{\^{e}}ncia Artificial (SIA)} [Bill pending; submitted 8 December 2025]. C{\^{a}}mara dos Deputados.
-
-\bibitem[Presid{\^{e}}ncia da Rep{\'{u}}blica(2015)]{brasil2015cpc} %
-Presid{\^{e}}ncia da Rep{\'{u}}blica do Brasil. (2015). \textit{Lei n{\textordmasculine} 13.105, de 16 de mar{\c{c}}o de 2015: C{\'{o}}digo de Processo Civil}. Di{\'{a}}rio Oficial da Uni{\~{a}}o.
-
-\bibitem[Presid{\^{e}}ncia da Rep{\'{u}}blica(2018)]{brasil2018lgpd} %
-Presid{\^{e}}ncia da Rep{\'{u}}blica do Brasil. (2018). \textit{Lei n{\textordmasculine} 13.709, de 14 de agosto de 2018: Lei Geral de Prote{\c{c}}{\~{a}}o de Dados Pessoais (LGPD)}. Di{\'{a}}rio Oficial da Uni{\~{a}}o.
 
 \bibitem[Raji et~al.(2020)]{raji2020} %
 Raji, I. D., Smart, A., White, R. N., Mitchell, M., Gebru, T., Hutchinson, B., Smith-Loud, J., Theron, D., \& Barnes, P. (2020). Closing the AI accountability gap: Defining an end-to-end framework for internal algorithmic auditing. In \textit{Proceedings of the 2020 Conference on Fairness, Accountability, and Transparency} (pp.~33--44). ACM. \url{https://doi.org/10.1145/3351095.3372873}
@@ -654,32 +609,38 @@ Raji, I. D., Smart, A., White, R. N., Mitchell, M., Gebru, T., Hutchinson, B., S
 \bibitem[Re and Solow-Niederman(2019)]{re2019} %
 Re, R. M., \& Solow-Niederman, A. (2019). Developing artificially intelligent justice. \textit{Stanford Technology Law Review}, \textit{22}, 242--289.
 
-\bibitem[SAIs(2020)]{sai2020} %
-Supreme Audit Institutions of Brazil, Finland, Germany, the Netherlands, Norway and the United Kingdom. (2020). \textit{Auditing machine learning algorithms: A white paper for public auditors} (first published 24 November 2020; accessed 27 November 2026). \url{https://www.auditingalgorithms.net}
-
-\bibitem[STJ(2025)]{stj2025} %
-Superior Tribunal de Justi{\c{c}}a. (2025). STJ lan{\c{c}}a novo motor de intelig{\^{e}}ncia artificial generativa para aumentar efici{\^{e}}ncia na produ{\c{c}}{\~{a}}o de decis{\~{o}}es [News item, 12 February 2025]. \url{https://www.stj.jus.br} (accessed 2 December 2026).
-
-\bibitem[STJ(2026a)]{stj2026faq} %
-Superior Tribunal de Justi{\c{c}}a. (2026a). \textit{Perguntas frequentes: Intelig{\^{e}}ncia Artificial} [Web page, STJ Logos topic]. Central de Ajuda. \url{https://www.stj.jus.br} (accessed 2 December 2026).
-
-\bibitem[STJ(2026b)]{stj2026in53} %
-Superior Tribunal de Justi{\c{c}}a. (2026b). \textit{Instru{\c{c}}{\~{a}}o Normativa STJ/GP n.~53, de 4 de novembro de 2026: Institui o Programa Confian{\c{c}}a Digital}. Di{\'{a}}rio da Justi{\c{c}}a Eletr{\^{o}}nico, 6 November 2026.
-
-\bibitem[STJ(2026c)]{stj2026ata} %
-Superior Tribunal de Justi{\c{c}}a. (2026c). \textit{Ata da reuni{\~{a}}o da Comiss{\~{a}}o de Tecnologia da Informa{\c{c}}{\~{a}}o, Intelig{\^{e}}ncia Artificial e Seguran{\c{c}}a Cibern{\'{e}}tica, 12 de agosto de 2026}. Portal da Transpar{\^{e}}ncia. \url{https://transparencia.stj.jus.br/wp-content/uploads/Ata-da-Reuniao-da-Comissao-de-tecnologia-12-08-2026.pdf}
-
-\bibitem[UNESCO(2025)]{unesco2025} %
-UNESCO. (2025). \textit{Guidelines for the use of AI systems in courts and tribunals}. UNESCO. \url{https://open-science.unesco.org/records/r8az6-kb349}
-
-\bibitem[U.S. GAO(2021)]{gao2021} %
-U.S. Government Accountability Office. (2021). \textit{Artificial intelligence: An accountability framework for federal agencies and other entities} (GAO-21-519SP). \url{https://www.gao.gov/products/gao-21-519sp}
-
 \bibitem[Wieringa(2020)]{wieringa2020} %
 Wieringa, M. (2020). What to account for when accounting for algorithms: A systematic literature review on algorithmic accountability. In \textit{Proceedings of the 2020 Conference on Fairness, Accountability, and Transparency} (pp.~1--18). ACM. \url{https://doi.org/10.1145/3351095.3372833}
 
 \bibitem[Zuiderwijk et~al.(2021)]{zuiderwijk2021} %
 Zuiderwijk, A., Chen, Y.-C., \& Salem, F. (2021). Implications of the use of artificial intelligence in public governance: A systematic literature review and a research agenda. \textit{Government Information Quarterly}, \textit{38}(3), 101577. \url{https://doi.org/10.1016/j.giq.2021.101577}
+
+\bibitem[Alon-Barkat and Busuioc(2023)]{alonbarkat2023} %
+Alon-Barkat, S., \& Busuioc, M. (2023). Human--AI interactions in public sector decision making: ``Automation bias'' and ``selective adherence'' to algorithmic advice. \textit{Journal of Public Administration Research and Theory}, \textit{33}(1), 153--169. \url{https://doi.org/10.1093/jopart/muac007}
+
+\bibitem[Fonseca(2025)]{fonseca2025} %
+Fonseca, B. (2025). Towards responsible AI governance in the Brazilian judiciary. \textit{Proceedings of the AAAI/ACM Conference on AI, Ethics, and Society}, \textit{8}(3), 2867--2868. \url{https://doi.org/10.1609/aies.v8i3.36774}
+
+\bibitem[Freire(2026)]{jaiaf2026} %
+Freire, D. L. (2026). JAIAF: A multi-pillar governance assessment framework for artificial intelligence tools in judicial institutions. \textit{Intelligent Decision Technologies} (accepted for publication). \url{https://doi.org/10.1177/18724981261516256}
+
+\bibitem[Garrett and Rudin(2024)]{garrett2024} %
+Garrett, B. L., \& Rudin, C. (2024). The right to a glass box: Rethinking the use of artificial intelligence in criminal justice. \textit{Cornell Law Review}, \textit{109}(3), 561--627.
+
+\bibitem[Garrett(2025)]{garrett2025} %
+Garrett, B. L. (2025). Artificial intelligence and procedural due process. \textit{Journal of Constitutional Law}, \textit{27}(5), 933--976.
+
+\bibitem[Kaminski and Urban(2021)]{kaminski2021} %
+Kaminski, M. E., \& Urban, J. M. (2021). The right to contest AI. \textit{Columbia Law Review}, \textit{121}(7), 1957--2048.
+
+\bibitem[Laine et~al.(2024)]{laine2024} %
+Laine, J., Minkkinen, M., \& M{\"{a}}ntym{\"{a}}ki, M. (2024). Ethics-based AI auditing: A systematic literature review on conceptualizations of ethical principles and knowledge contributions to stakeholders. \textit{Information \& Management}, \textit{61}(5), 103969. \url{https://doi.org/10.1016/j.im.2024.103969}
+
+\bibitem[M{\"{o}}kander(2023)]{mokander2023b} %
+M{\"{o}}kander, J. (2023). Auditing of AI: Legal, ethical and technical approaches. \textit{Digital Society}, \textit{2}, 49. \url{https://doi.org/10.1007/s44206-023-00074-y}
+
+\bibitem[Robaldo et~al.(2024)]{robaldo2024} %
+Robaldo, L., Batsakis, S., Calegari, R., Calimeri, F., Fujita, M., Governatori, G., Morelli, M. C., Pacenza, F., Pisano, G., Satoh, K., Tachmazidis, I., \& Zangari, J. (2024). Compliance checking on first-order knowledge with conflicting and compensatory norms: A comparison among currently available technologies. \textit{Artificial Intelligence and Law}, \textit{32}(2), 505--555. \url{https://doi.org/10.1007/s10506-023-09360-z}
 
 \end{thebibliography}
 
